@@ -17,7 +17,15 @@ const examples = [
   "quick-notes",
   "stopwatch",
   "pomodoro-focus",
-  "shopping-list"
+  "shopping-list",
+  "browser-startpage",
+  "number-to-words-fa",
+  "words-to-number-fa",
+  "blog-notebook",
+  "music-player",
+  "hijri-gregorian-converter",
+  "discount-calculator",
+  "profit-calculator"
 ];
 
 for (const name of examples) {
