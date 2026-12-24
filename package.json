@@ -8,7 +8,7 @@
     "test": "node --test test/*.test.js"
   },
   "devDependencies": {
-    "@axt/core": "0.21.0"
+    "@axt/core": "git+https://github.com/ebidarya630-bit/core.git#main"
   },
   "engines": {
     "node": ">=20"
