@@ -7,7 +7,8 @@ const examples = [
   "calculator",
   "expense-tracker",
   "knowledge-quiz",
-  "task-board"
+  "task-board",
+  "accessibility-auditor"
 ];
 
 for (const name of examples) {
