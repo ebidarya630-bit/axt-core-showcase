@@ -25,7 +25,7 @@ The official public showcase for **AXT CORE**, a tag-based language for web docu
 Install the CORE package in your JavaScript application:
 
 ```sh
-npm install @axt/core
+npm install git+https://github.com/ebidarya630-bit/core.git
 ```
 
 Fetch a source file and render it in the browser:
