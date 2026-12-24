@@ -236,3 +236,12 @@ The test suite recursively validates and compiles all XTCR examples. Audio expor
 | Haskell | 20 | [programming-haskell/](./programming-haskell/README.md) |
 | Assembly | 20 | [programming-assembly/](./programming-assembly/README.md) |
 | Solidity | 20 | [programming-solidity/](./programming-solidity/README.md) |
+
+
+## CORE Learning Academy
+
+۱۰ درس تعاملی برای یادگیری خود زبان CORE: [فهرست درس‌ها](core-learning/README.md).
+
+## Number Tools Collection
+
+۵۰۰ برنامه در ۲۵ خانواده محاسباتی: [فهرست کامل ابزارها](number-tools/README.md).
