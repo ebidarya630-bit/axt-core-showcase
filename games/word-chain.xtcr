@@ -1,0 +1,7 @@
+<core>
+<html><main class="game"><small>AXT CORE · GAME ARCADE</small><h1>Word Chain</h1><p>Enter a word starting with the last letter of the previous word.</p><h2 id="last">Start with any word</h2><input id="word" placeholder="Your word"><button id="send">Submit</button><p id="count">Words: 0</p><p id="status" role="status"></p></main></html>
+<css>body{margin:0;padding:20px;background:#101b2a;color:#f5f7fb;font:16px system-ui}.game{max-width:680px;margin:auto;padding:22px;background:#1a2b40;border-radius:18px;text-align:center}small{color:#74d7c3;letter-spacing:2px}button{padding:10px 15px;margin:5px;border:0;border-radius:9px;background:#74d7c3;color:#102b2b;font-weight:700}input{padding:10px;border-radius:8px;font:inherit}#status{color:#9fe6d9}</css>
+<javascript>
+let lastWord="",usedWords=new Set(),total=0;send.onclick=()=>{const w=word.value.trim().toLowerCase();if(!/^[a-zA-Z]+$/.test(w)){status.textContent="Use one English word.";return}if(usedWords.has(w)){status.textContent="Already used!";return}if(lastWord&&w[0]!==lastWord[lastWord.length-1]){status.textContent="Start with "+lastWord[lastWord.length-1].toUpperCase();return}usedWords.add(w);lastWord=w;total++;last.textContent="Next word starts with: "+w[w.length-1].toUpperCase();count.textContent="Words: "+total;word.value="";status.textContent="Good one!"};
+</javascript>
+</core>
