@@ -1,0 +1,11 @@
+<core>
+  <html>
+    <main class="app"><p class="eyebrow">AXT CORE · SHOWCASE</p><h1>Text Case Converter</h1><textarea id="source" placeholder="Type or paste text"></textarea><button data-case="upper">UPPERCASE</button><button data-case="lower">lowercase</button><button data-case="title">Title Case</button><button data-case="sentence">Sentence case</button><textarea id="result" readonly></textarea><button id="copy">Copy result</button><p id="status" role="status" aria-live="polite"></p></main>
+  </html>
+  <css>
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;padding:22px;background:#101b2a;color:#f4f7fb;font:16px system-ui,sans-serif;display:grid;place-items:center}.app{width:min(100%,680px);padding:26px;border:1px solid #30465e;border-radius:20px;background:#192a3e}.eyebrow{color:#74d7c3;font-size:11px;font-weight:800;letter-spacing:.15em}h1{margin-top:8px}input,textarea,select,button{font:inherit;padding:10px;border-radius:9px;border:1px solid #52677d;margin:5px 0;max-width:100%}input,textarea,select{background:#0e1a29;color:#fff}button{background:#74d7c3;color:#102b2b;border:0;font-weight:700;cursor:pointer}textarea{width:100%;min-height:160px}pre,iframe{max-width:100%;width:100%;overflow:auto;background:#0d1724;color:#d9e8f4;border-radius:10px;padding:12px}#status{color:#9fe6d9;min-height:1.3em}label{display:inline-block;margin:5px}li{padding:5px} 
+  </css>
+  <javascript>
+document.querySelectorAll("[data-case]").forEach(b=>b.onclick=()=>{let s=source.value;result.value=b.dataset.case==="upper"?s.toUpperCase():b.dataset.case==="lower"?s.toLowerCase():b.dataset.case==="title"?s.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase()):s.toLowerCase().replace(/(^\s*\w|[.!?]\s+\w)/g,c=>c.toUpperCase())});copy.onclick=async()=>{try{await navigator.clipboard.writeText(result.value);status.textContent="Copied."}catch{status.textContent="Select and copy the result manually."}};
+  </javascript>
+</core>
