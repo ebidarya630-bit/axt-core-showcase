@@ -24,6 +24,10 @@ The official public showcase for **AXT CORE**, a tag-based language for web docu
 | Password Strength Checker | Local password-strength heuristics with privacy warnings | [password-strength-checker.xtcr](examples/password-strength-checker.xtcr) |
 | Image Compressor | Converts and compresses images locally to WebP or JPEG | [image-compressor.xtcr](examples/image-compressor.xtcr) |
 | Invoice Builder | Creates printable itemized invoices with tax totals | [invoice-builder.xtcr](examples/invoice-builder.xtcr) |
+| Quick Notes | Creates, saves, lists, and deletes private local notes | [quick-notes.xtcr](examples/quick-notes.xtcr) |
+| Stopwatch | Start, pause, resume, lap, and reset timing | [stopwatch.xtcr](examples/stopwatch.xtcr) |
+| Pomodoro Focus | Configurable focus and break countdown sessions | [pomodoro-focus.xtcr](examples/pomodoro-focus.xtcr) |
+| Shopping List | Adds items, checks purchases, and clears completed items | [shopping-list.xtcr](examples/shopping-list.xtcr) |
 
 ## Run an example
 
