@@ -1,0 +1,45 @@
+<core>
+<html>
+<main class="app">
+<p class="eyebrow">AXT CORE · LANGUAGE LAB</p>
+<h1>Participles Practice Lab</h1>
+<p class="hint">Participles Practice Lab helps you practice Dari and other languages. Add your own examples, review them, and keep progress on this device.</p>
+<div class="chips"><span>Dari focus</span><span>Multilingual</span><span>Local-first</span></div>
+<label for="language">Target language</label><input id="language" value="Dari" maxlength="50">
+<label for="front">Word, phrase, rule or prompt</label><input id="front" placeholder="Enter a word or sentence">
+<label for="back">Meaning, translation or answer</label><input id="back" placeholder="Add meaning, example or answer">
+<label for="note">Pronunciation / notes / topic</label><input id="note" placeholder="Optional pronunciation, topic or example">
+<div class="actions"><button id="add">Add to study set</button><button id="practice" class="secondary">Practice</button><button id="speak" class="secondary">Listen</button><button id="export" class="secondary">Export CSV</button></div>
+<section class="practice"><div class="small">PRACTICE CARD</div><h2 id="prompt">Add your first item to begin</h2><p id="answer" hidden></p><div class="actions"><button id="reveal" class="secondary">Reveal answer</button><button id="known" class="secondary">I know this</button><button id="missed" class="secondary">Review again</button></div></section>
+<div class="stats"><div><b id="total">0</b><span>Items</span></div><div><b id="knownCount">0</b><span>Known</span></div><div><b id="due">0</b><span>To review</span></div></div>
+<label for="filter">Search study set</label><input id="filter" placeholder="Filter words, meanings or notes">
+<div id="items" class="items"></div><p id="status" role="status" aria-live="polite">Your study set is stored locally in this browser.</p>
+<p class="note">Translation and pronunciation can vary by region and context. Check important language usage with a trusted native-level source. Speech playback depends on voices installed in your browser.</p>
+</main>
+</html>
+<css>
+*{box-sizing:border-box}body{margin:0;padding:22px;background:#edf5f4;color:#20353a;font-family:system-ui,sans-serif}.app{max-width:850px;margin:16px auto;padding:26px;background:white;border:1px solid #d9e8e5;border-radius:20px;box-shadow:0 12px 36px #153c3510}.eyebrow{color:#078b78;font-size:11px;font-weight:850;letter-spacing:.14em}h1{margin:8px 0;font-size:clamp(25px,5vw,38px)}.hint,.note{color:#65777b;line-height:1.65}.chips{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.chips span{background:#e6f5f1;color:#167565;padding:6px 10px;border-radius:99px;font-size:12px}label{display:block;margin:15px 0 6px;font-weight:700;font-size:14px}input{width:100%;padding:12px;border:1px solid #cbdad9;border-radius:10px;font:inherit}.actions{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}button{border:0;border-radius:10px;padding:10px 14px;background:#087e70;color:white;font:inherit;font-weight:700;cursor:pointer}.secondary{background:#e8f2f0;color:#245b52}.practice{margin:20px 0;padding:20px;background:#f2f8f7;border:1px solid #deebe8;border-radius:15px}.practice h2{font-size:23px;min-height:35px}.small{font-size:10px;letter-spacing:.15em;font-weight:800;color:#168574}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stats div{padding:13px;background:#f4f8f8;border-radius:12px;text-align:center}.stats b,.stats span{display:block}.stats b{font-size:23px;color:#087e70}.stats span{font-size:12px;color:#68797b}.items{display:grid;gap:8px;margin-top:12px}.item{padding:12px;border:1px solid #e0e9e7;border-radius:10px;display:flex;justify-content:space-between;gap:12px}.item small{display:block;color:#6c7d7c}.item button{padding:6px 9px}.note{font-size:12px;border-top:1px solid #e5eeee;padding-top:12px}@media(max-width:560px){.app{padding:17px}.item{flex-direction:column}.actions button{flex:1}}
+</css>
+<javascript>
+const CFG={"title":"Participles Practice Lab","slug":"participles-practice-lab","op":"participles","lang":"Dari"};
+const $=id=>document.getElementById(id);
+const KEY="axt-language-"+CFG.slug;
+let data=[];let current=-1;let revealed=false;
+try{data=JSON.parse(localStorage.getItem(KEY)||"[]");if(!Array.isArray(data))data=[];}catch(e){data=[];}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(data));}catch(e){$("status").textContent="Storage unavailable. Export your study set to keep a copy.";}}
+function say(text){const utter=new SpeechSynthesisUtterance(text);utter.lang=$("language").value||"en";speechSynthesis.cancel();speechSynthesis.speak(utter);}
+function update(){const q=$("filter").value.toLowerCase();$("total").textContent=data.length;$("knownCount").textContent=data.filter(x=>x.known).length;$("due").textContent=data.filter(x=>!x.known).length;const shown=data.map((x,i)=>({...x,i})).filter(x=>(x.front+" "+x.back+" "+x.note).toLowerCase().includes(q));$("items").innerHTML=shown.map(x=>'<div class="item"><div><b>'+escapeHtml(x.front)+'</b><small>'+escapeHtml(x.back)+' · '+escapeHtml(x.note||"No notes")+'</small></div><button data-remove="'+x.i+'" class="secondary">Delete</button></div>').join("");}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function show(){if(!data.length){$("prompt").textContent="Add your first item to begin";$("answer").hidden=true;return;}current=(current+1)%data.length;revealed=false;$("prompt").textContent=data[current].front;$("answer").textContent=data[current].back;$("answer").hidden=true;}
+$("add").onclick=()=>{const front=$("front").value.trim(),back=$("back").value.trim();if(!front||!back){$("status").textContent="Enter both a prompt and an answer.";return;}data.push({front,back,note:$("note").value.trim(),lang:$("language").value,known:false,created:Date.now()});$("front").value="";$("back").value="";$("note").value="";save();update();if(current<0)show();$("status").textContent="Added to your local study set.";};
+$("practice").onclick=()=>{show();$("status").textContent="New practice card ready.";};
+$("reveal").onclick=()=>{if(current<0||!data[current])return;$("answer").hidden=false;revealed=true;};
+$("known").onclick=()=>{if(current<0||!data[current])return;data[current].known=true;save();update();show();};
+$("missed").onclick=()=>{if(current<0||!data[current])return;data[current].known=false;save();update();show();};
+$("speak").onclick=()=>{const text=current>=0&&data[current]?data[current].front:$("front").value;if(text)say(text);else $("status").textContent="Choose a card or enter text first.";};
+$("filter").oninput=update;
+$("items").onclick=e=>{const b=e.target.closest("[data-remove]");if(!b)return;data.splice(Number(b.dataset.remove),1);if(current>=data.length)current=data.length-1;save();update();show();};
+$("export").onclick=()=>{const rows=[["language","front","back","notes"],...data.map(x=>[x.lang,x.front,x.back,x.note])];const csv=rows.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(",")).join("\n");const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.download=CFG.slug+".csv";a.click();URL.revokeObjectURL(a.href);};
+update();if(data.length)show();
+</javascript>
+</core>

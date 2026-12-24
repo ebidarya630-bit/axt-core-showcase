@@ -187,3 +187,20 @@ Added **200 audio-focused applications** in ten categories: file inspection, rec
 - [Podcast and Audio Production](audio-production/README.md)
 
 The test suite recursively validates and compiles all XTCR examples. Audio export is generally uncompressed WAV; recording uses browser-supported MediaRecorder formats. No cloud upload is performed by these examples.
+
+## Language learning applications
+
+200 interactive language-learning tools covering vocabulary, writing systems, grammar, conjugation, speaking, listening, reading, writing, phrasebooks and study planning. Study sets are stored locally in the browser and can be exported as CSV.
+
+| Category | Apps | Catalogue |
+| --- | ---: | --- |
+| Vocabulary & Flashcards | 20 | [language-vocabulary/](./language-vocabulary/README.md) |
+| Alphabets & Writing Systems | 20 | [alphabets-and-scripts/](./alphabets-and-scripts/README.md) |
+| Grammar & Sentence Building | 20 | [grammar-and-sentences/](./grammar-and-sentences/README.md) |
+| Verbs & Conjugation | 20 | [verbs-and-conjugation/](./verbs-and-conjugation/README.md) |
+| Pronunciation & Speaking | 20 | [pronunciation-and-speaking/](./pronunciation-and-speaking/README.md) |
+| Listening & Dictation | 20 | [listening-and-dictation/](./listening-and-dictation/README.md) |
+| Reading & Comprehension | 20 | [reading-and-comprehension/](./reading-and-comprehension/README.md) |
+| Writing & Translation | 20 | [writing-and-translation/](./writing-and-translation/README.md) |
+| Multilingual Phrasebooks | 20 | [multilingual-phrasebooks/](./multilingual-phrasebooks/README.md) |
+| Study Plans, Tests & Multilingual Tools | 20 | [language-study-tools/](./language-study-tools/README.md) |
