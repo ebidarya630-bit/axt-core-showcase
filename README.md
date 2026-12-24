@@ -69,6 +69,10 @@ The official public showcase for **AXT CORE**, a tag-based language for web docu
 | CSS Gradient Maker | Builds and copies CSS linear gradients | [gradient-maker.xtcr](image-tools/gradient-maker.xtcr) |
 | Typing Speed Test | Estimates typing speed and accuracy | [typing-speed-test.xtcr](text-tools/typing-speed-test.xtcr) |
 
+## Developer Studio
+
+The [developer-tools/](developer-tools/) directory contains **56 standalone developer utilities**, including code formatters, JSON tools, HTML/CSS inspectors, API helpers, and project configuration generators. Browse the [complete developer-tool catalogue](developer-tools/README.md).
+
 ## Text Studio
 
 The [text-tools/](text-tools/) folder now contains **56 standalone text programs**. Browse the [complete text-tool catalogue](text-tools/README.md) for writing cleanup, Persian text normalization, formatting, extraction, analysis, and conversion utilities.
