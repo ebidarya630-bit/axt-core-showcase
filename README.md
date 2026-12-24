@@ -52,6 +52,22 @@ The official public showcase for **AXT CORE**, a tag-based language for web docu
 | Random Picker | Selects one item from a user-provided list | [random-picker.xtcr](examples/random-picker.xtcr) |
 | Monthly Calendar | Displays a selectable month in a calendar grid | [monthly-calendar.xtcr](examples/monthly-calendar.xtcr) |
 | Alarm Clock | Sets a local browser alarm for a chosen time | [alarm-clock.xtcr](examples/alarm-clock.xtcr) |
+| Emoji Combiner | Builds copyable emoji sequences from selected symbols | [emoji-combiner.xtcr](examples/emoji-combiner.xtcr) |
+| GIF Maker | Creates animated GIFs from selected image frames using a CDN encoder | [gif-maker.xtcr](examples/gif-maker.xtcr) |
+| Image Theme Changer | Applies visual filters and exports themed images | [image-theme-changer.xtcr](examples/image-theme-changer.xtcr) |
+| Emoji Word Quiz | Guesses words from emoji clues and tracks score | [emoji-guess.xtcr](examples/emoji-guess.xtcr) |
+| Color Picker | Picks colors and displays HEX, RGB, and HSL values | [color-picker.xtcr](examples/color-picker.xtcr) |
+| Simple Photo Editor | Adjusts brightness, contrast, saturation, and grayscale locally | [photo-editor.xtcr](examples/photo-editor.xtcr) |
+| Simple Audio Editor | Previews a selected range and exports trimmed WAV audio locally | [audio-editor.xtcr](examples/audio-editor.xtcr) |
+| Simple Video Trimmer | Exports a selected video segment as WebM where MediaRecorder is supported | [video-editor.xtcr](examples/video-editor.xtcr) |
+| Markdown Previewer | Renders a safe basic Markdown subset locally | [markdown-preview.xtcr](examples/markdown-preview.xtcr) |
+| CSV Viewer | Opens local CSV files in a table (simple comma-separated parser) | [csv-viewer.xtcr](examples/csv-viewer.xtcr) |
+| Base64 Tool | Encodes and decodes UTF-8 text locally | [base64-tool.xtcr](examples/base64-tool.xtcr) |
+| URL Encoder / Decoder | Encodes and decodes URL components | [url-tool.xtcr](examples/url-tool.xtcr) |
+| Regex Tester | Tests regular expressions against sample text | [regex-tester.xtcr](examples/regex-tester.xtcr) |
+| Text Difference Checker | Compares two texts line by line | [text-diff.xtcr](examples/text-diff.xtcr) |
+| CSS Gradient Maker | Builds and copies CSS linear gradients | [gradient-maker.xtcr](examples/gradient-maker.xtcr) |
+| Typing Speed Test | Estimates typing speed and accuracy | [typing-speed-test.xtcr](examples/typing-speed-test.xtcr) |
 
 ## Run an example
 
