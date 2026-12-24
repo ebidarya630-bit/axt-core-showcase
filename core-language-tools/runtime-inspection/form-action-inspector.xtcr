@@ -1,0 +1,5 @@
+<core>
+<html><main class="tool"><p class="eyebrow">AXT CORE · RUNTIME INSPECTION</p><h1>Form Action Inspector</h1><p>List form actions.</p><textarea id="src" placeholder="Paste CORE source with web blocks"></textarea><button id="run">Inspect</button><pre id="out"></pre></main></html>
+<css>*{box-sizing:border-box}body{margin:0;padding:20px;background:#101b2a;color:#f4f7fb;font:15px system-ui}.tool{max-width:780px;margin:auto;padding:24px;background:#192a3e;border:1px solid #30465e;border-radius:16px}.eyebrow{color:#08ffc8;font-size:11px;font-weight:800}textarea{width:100%;height:180px;background:#0e1a29;color:white;border:1px solid #52677d;border-radius:8px;padding:12px}button{width:100%;padding:12px;margin:10px 0;background:#08ffc8;border:0;border-radius:8px;font-weight:800}pre{white-space:pre-wrap;background:#0d1724;padding:14px;border-radius:8px}</css>
+<javascript>const src=document.querySelector('#src'),out=document.querySelector('#out');document.querySelector('#run').onclick=()=>{const s=src.value;let r='';try{r=(s.match(/<form[^>]*>/gi)||[]).join('\\n')}catch(e){r=e.message}out.textContent=r||'No matching API patterns found'};</javascript>
+</core>
