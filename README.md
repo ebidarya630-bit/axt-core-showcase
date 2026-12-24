@@ -36,6 +36,22 @@ The official public showcase for **AXT CORE**, a tag-based language for web docu
 | Hijri ⇄ Gregorian Converter | Converts dates using browser Islamic calendar support; results may vary by locale | [hijri-gregorian-converter.xtcr](examples/hijri-gregorian-converter.xtcr) |
 | Discount Calculator | Calculates discount amount and final price | [discount-calculator.xtcr](examples/discount-calculator.xtcr) |
 | Profit Calculator | Calculates profit/loss, margin, and markup | [profit-calculator.xtcr](examples/profit-calculator.xtcr) |
+| Local File Opener | Previews local text, image, and PDF files without uploading | [file-opener.xtcr](examples/file-opener.xtcr) |
+| Local File Editor | Opens and edits text files locally, then downloads the result | [file-editor.xtcr](examples/file-editor.xtcr) |
+| HTML Code Editor | Edits HTML/CSS/JS with a sandboxed live preview | [code-editor.xtcr](examples/code-editor.xtcr) |
+| Voice Recorder | Records microphone audio after permission and downloads the recording | [voice-recorder.xtcr](examples/voice-recorder.xtcr) |
+| Digital Clock | Live local time and date with 12/24-hour display | [digital-clock.xtcr](examples/digital-clock.xtcr) |
+| Countdown Timer | Start, pause, resume, and reset a custom countdown | [countdown-timer.xtcr](examples/countdown-timer.xtcr) |
+| Length Converter | Converts meters, kilometers, centimeters, miles, and feet | [unit-converter.xtcr](examples/unit-converter.xtcr) |
+| Text Case Converter | Converts text to upper, lower, title, and sentence case | [text-case-converter.xtcr](examples/text-case-converter.xtcr) |
+| Word Counter | Counts words, characters, and sentences | [word-counter.xtcr](examples/word-counter.xtcr) |
+| Daily Habit Tracker | Tracks daily habits; browser storage is optional | [habit-tracker.xtcr](examples/habit-tracker.xtcr) |
+| Password Generator | Generates random passwords locally | [password-generator.xtcr](examples/password-generator.xtcr) |
+| HEX ⇄ RGB Color Tool | Converts HEX colors to RGB and previews the color | [color-converter.xtcr](examples/color-converter.xtcr) |
+| Age Calculator | Calculates age in years, months, and days | [age-calculator.xtcr](examples/age-calculator.xtcr) |
+| Random Picker | Selects one item from a user-provided list | [random-picker.xtcr](examples/random-picker.xtcr) |
+| Monthly Calendar | Displays a selectable month in a calendar grid | [monthly-calendar.xtcr](examples/monthly-calendar.xtcr) |
+| Alarm Clock | Sets a local browser alarm for a chosen time | [alarm-clock.xtcr](examples/alarm-clock.xtcr) |
 
 ## Run an example
 
