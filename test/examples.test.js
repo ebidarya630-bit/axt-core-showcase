@@ -41,7 +41,23 @@ const examples = [
   "age-calculator",
   "random-picker",
   "monthly-calendar",
-  "alarm-clock"
+  "alarm-clock",
+  "emoji-combiner",
+  "gif-maker",
+  "image-theme-changer",
+  "emoji-guess",
+  "color-picker",
+  "photo-editor",
+  "audio-editor",
+  "video-editor",
+  "markdown-preview",
+  "csv-viewer",
+  "base64-tool",
+  "url-tool",
+  "regex-tester",
+  "text-diff",
+  "gradient-maker",
+  "typing-speed-test"
 ];
 
 for (const name of examples) {
