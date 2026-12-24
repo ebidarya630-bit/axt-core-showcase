@@ -25,7 +25,23 @@ const examples = [
   "music-player",
   "hijri-gregorian-converter",
   "discount-calculator",
-  "profit-calculator"
+  "profit-calculator",
+  "file-opener",
+  "file-editor",
+  "code-editor",
+  "voice-recorder",
+  "digital-clock",
+  "countdown-timer",
+  "unit-converter",
+  "text-case-converter",
+  "word-counter",
+  "habit-tracker",
+  "password-generator",
+  "color-converter",
+  "age-calculator",
+  "random-picker",
+  "monthly-calendar",
+  "alarm-clock"
 ];
 
 for (const name of examples) {
