@@ -77,7 +77,7 @@ The showcase keeps its game projects together in a dedicated [games/](games/) di
 
 ## Organized project directories
 
-Every project is stored in a topic-specific folder. New additions must be placed in the matching category and included in that folder's README and automated validation.
+Every project is stored in a topic-specific folder. New additions must be placed in the matching category and included in that folder's README and automated validation. See the [category placement policy](docs/category-policy.md) for the required review and update process.
 
 | Directory | Contents |
 | --- | --- |

@@ -29,3 +29,7 @@ Do not submit copied projects, trivial variations, duplicate files, or generated
 - [ ] No secrets, private data, or unnecessary tracking are included.
 - [ ] Third-party code and assets have clear licenses.
 - [ ] Setup and testing steps are documented.
+
+## Category placement
+
+Before adding or updating a project, follow the [Showcase category policy](category-policy.md). Check the destination folder's README for existing functionality, avoid duplicates, update the folder catalogue, and add compile validation. New application source files belong in a topic folder, never in the repository root or the retired flat examples/ folder.
