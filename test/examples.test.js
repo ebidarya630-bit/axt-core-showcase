@@ -1,0 +1,23 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+import { analyze, compileWeb } from "@axt/core";
+
+const examples = [
+  "calculator",
+  "expense-tracker",
+  "knowledge-quiz",
+  "task-board"
+];
+
+for (const name of examples) {
+  test(name + " is valid CORE and compiles to a web document", async () => {
+    const source = await readFile(new URL("../examples/" + name + ".xtcr", import.meta.url), "utf8");
+    const result = analyze(source);
+    assert.equal(result.valid, true, JSON.stringify(result.diagnostics));
+    const document = compileWeb(source);
+    assert.equal(typeof document, "string");
+    assert.match(document, /<html[\\s>]/i);
+    assert.match(document, /<script[\\s>]/i);
+  });
+}
