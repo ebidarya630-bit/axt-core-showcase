@@ -1,0 +1,48 @@
+<core>
+<html>
+<main class="app">
+<p class="eyebrow">AXT CORE · PROGRAMMING ACADEMY</p>
+<h1>Solidity · Parameters and Return Values</h1>
+<p class="intro">Smart contract development for Ethereum-compatible chains. This focused lesson is part of the AXT CORE programming-language learning collection.</p>
+<div class="tags"><span>Solidity</span><span>Lesson 9 of 20</span><span>Practice lab</span></div>
+<section class="lesson"><h2>Learning objective</h2><p id="goal"></p><p class="tip">Read the example, edit the code, write your own notes, then complete the self-check. The editor is a learning workspace and does not execute code.</p></section>
+<label for="editor">Code workspace</label>
+<textarea id="editor" spellcheck="false"></textarea>
+<div class="actions"><button id="copy">Copy code</button><button id="reset" class="secondary">Restore example</button><button id="solution" class="secondary">Show example</button></div>
+<section class="task"><h2>Practice challenge</h2><p id="challenge"></p><label for="answer">What did you learn or change?</label><textarea id="answer" rows="3" placeholder="Describe your solution or explain the concept..."></textarea><label for="check">Self-check question</label><p id="question"></p><input id="check" placeholder="Write a short answer">
+<div class="actions"><button id="complete">Mark lesson complete</button><button id="save" class="secondary">Save notes</button></div></section>
+<div class="stats"><div><b id="done">No</b><span>Completed</span></div><div><b id="saved">0</b><span>Saved notes</span></div><div><b id="chars">0</b><span>Code characters</span></div></div>
+<p id="status" role="status" aria-live="polite">Your progress is saved locally in this browser.</p>
+<a id="docs" target="_blank" rel="noopener noreferrer">Official language documentation ↗</a>
+<p class="warning">Code is not executed in this page. Test it in the language's official runtime or development environment. Always review code before running it.</p>
+</main>
+</html>
+<css>
+*{box-sizing:border-box}body{margin:0;padding:22px;background:#edf5f4;color:#20353a;font-family:system-ui,sans-serif}.app{max-width:900px;margin:15px auto;padding:26px;background:#fff;border:1px solid #d9e8e5;border-radius:20px;box-shadow:0 12px 36px #153c3510}.eyebrow{color:#078b78;font-size:11px;font-weight:850;letter-spacing:.14em}h1{font-size:clamp(25px,5vw,38px);margin:8px 0}.intro,.tip,.warning{color:#65777b;line-height:1.65}.tags{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.tags span{padding:6px 10px;border-radius:99px;background:#e6f5f1;color:#167565;font-size:12px}.lesson,.task{padding:18px;margin:16px 0;background:#f3f8f7;border:1px solid #dfebe8;border-radius:14px}.lesson h2,.task h2{margin-top:0;font-size:19px}label{display:block;font-weight:700;font-size:14px;margin:15px 0 6px}textarea,input{width:100%;padding:12px;border:1px solid #cbdad9;border-radius:10px;font:inherit}#editor{min-height:250px;background:#15252b;color:#d6f5e9;font:13px/1.65 ui-monospace,monospace;tab-size:2}.actions{display:flex;flex-wrap:wrap;gap:8px;margin:13px 0}button{border:0;border-radius:10px;padding:10px 14px;background:#087e70;color:white;font:inherit;font-weight:700;cursor:pointer}.secondary{background:#e8f2f0;color:#245b52}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}.stats div{padding:13px;background:#f4f8f8;border-radius:12px;text-align:center}.stats b,.stats span{display:block}.stats b{font-size:20px;color:#087e70}.stats span{font-size:12px;color:#68797b}.warning{font-size:12px;border-top:1px solid #e5eeee;padding-top:12px}a{color:#087e70;font-weight:700}@media(max-width:560px){.app{padding:17px}.actions button{flex:1}}
+</css>
+<javascript>
+const CFG={"id":"solidity","name":"Solidity","lesson":"Parameters and Return Values","goal":"Pass information into reusable code and return results.","slug":"solidity-09-parameters-and-return-values","snippet":"// SPDX-License-Identifier: MIT\npragma solidity ^0.8.20;\n\ncontract Greeting {\n    string public message = \"Hello, AXT!\";\n}","docs":"https://docs.soliditylang.org/"};
+const $=id=>document.getElementById(id);
+const KEY="axt-code-academy-"+CFG.slug;
+let state={done:false,notes:"",answer:"",code:CFG.snippet,check:""};
+try{const old=JSON.parse(localStorage.getItem(KEY)||"null");if(old&&typeof old==="object")state={...state,...old};}catch(e){}
+$("goal").textContent=CFG.goal;
+$("challenge").textContent="Adapt the example for "+CFG.lesson.toLowerCase()+". Add one meaningful variation, test your reasoning against the language rules, and explain why your changes work.";
+$("question").textContent="In "+CFG.name+", what is one important rule or idea to remember about "+CFG.lesson.toLowerCase()+"?";
+$("editor").value=state.code||CFG.snippet;
+$("answer").value=state.answer||"";
+$("check").value=state.check||"";
+$("docs").href=CFG.docs;
+function persist(){state.code=$("editor").value;state.answer=$("answer").value;state.check=$("check").value;try{localStorage.setItem(KEY,JSON.stringify(state));$("status").textContent="Progress saved on this device.";}catch(e){$("status").textContent="Browser storage is unavailable. Copy or export your work manually.";}}
+function update(){ $("done").textContent=state.done?"Yes":"No";$("saved").textContent=(state.answer||"").trim().length?"Yes":"No";$("chars").textContent=$("editor").value.length;}
+$("editor").addEventListener("input",()=>{update();});
+$("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("editor").value);$("status").textContent="Code copied to clipboard.";}catch(e){$("status").textContent="Clipboard access is unavailable. Select and copy the code manually."; }};
+$("reset").onclick=()=>{$("editor").value=CFG.snippet;update();persist();};
+$("solution").onclick=()=>{$("editor").value=CFG.snippet;update();$("status").textContent="Starter example restored. Extend it with your own solution.";};
+$("save").onclick=()=>{persist();update();};
+$("complete").onclick=()=>{state.done=true;persist();update();$("status").textContent="Lesson marked complete. Keep practicing!";};
+$("answer").addEventListener("input",()=>{state.answer=$("answer").value;update();});
+$("check").addEventListener("input",()=>{state.check=$("check").value;});
+update();
+</javascript>
+</core>

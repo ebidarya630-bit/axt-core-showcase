@@ -204,3 +204,35 @@ The test suite recursively validates and compiles all XTCR examples. Audio expor
 | Writing & Translation | 20 | [writing-and-translation/](./writing-and-translation/README.md) |
 | Multilingual Phrasebooks | 20 | [multilingual-phrasebooks/](./multilingual-phrasebooks/README.md) |
 | Study Plans, Tests & Multilingual Tools | 20 | [language-study-tools/](./language-study-tools/README.md) |
+
+## Programming language learning academy
+
+**500 programming lessons across 25 languages**, from Python, JavaScript and TypeScript to C, C++, Rust, Go, SQL, HTML, CSS, Bash, PowerShell, Swift, Kotlin, R, Haskell, Assembly and Solidity. Each lesson has an editable code workspace, focused practice challenge, self-check, local progress and official documentation link. Code is not executed inside the lesson page.
+
+| Language | Lessons | Catalogue |
+| --- | ---: | --- |
+| Python | 20 | [programming-python/](./programming-python/README.md) |
+| JavaScript | 20 | [programming-javascript/](./programming-javascript/README.md) |
+| TypeScript | 20 | [programming-typescript/](./programming-typescript/README.md) |
+| Java | 20 | [programming-java/](./programming-java/README.md) |
+| C | 20 | [programming-c/](./programming-c/README.md) |
+| C++ | 20 | [programming-cpp/](./programming-cpp/README.md) |
+| C# | 20 | [programming-csharp/](./programming-csharp/README.md) |
+| Go | 20 | [programming-go/](./programming-go/README.md) |
+| Rust | 20 | [programming-rust/](./programming-rust/README.md) |
+| PHP | 20 | [programming-php/](./programming-php/README.md) |
+| Ruby | 20 | [programming-ruby/](./programming-ruby/README.md) |
+| Swift | 20 | [programming-swift/](./programming-swift/README.md) |
+| Kotlin | 20 | [programming-kotlin/](./programming-kotlin/README.md) |
+| Dart | 20 | [programming-dart/](./programming-dart/README.md) |
+| R | 20 | [programming-r/](./programming-r/README.md) |
+| SQL | 20 | [programming-sql/](./programming-sql/README.md) |
+| HTML | 20 | [programming-html/](./programming-html/README.md) |
+| CSS | 20 | [programming-css/](./programming-css/README.md) |
+| Bash | 20 | [programming-bash/](./programming-bash/README.md) |
+| PowerShell | 20 | [programming-powershell/](./programming-powershell/README.md) |
+| Lua | 20 | [programming-lua/](./programming-lua/README.md) |
+| Scala | 20 | [programming-scala/](./programming-scala/README.md) |
+| Haskell | 20 | [programming-haskell/](./programming-haskell/README.md) |
+| Assembly | 20 | [programming-assembly/](./programming-assembly/README.md) |
+| Solidity | 20 | [programming-solidity/](./programming-solidity/README.md) |
