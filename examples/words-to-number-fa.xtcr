@@ -1,0 +1,11 @@
+<core>
+  <html>
+    <main class="app"><p class="eyebrow">AXT CORE · SHOWCASE</p><h1>حروف به عدد فارسی</h1><textarea id="words" placeholder="مثلاً یکصد و بیست و سه"></textarea><button id="go">تبدیل</button><h2 id="out"></h2><p id="status" role="status" aria-live="polite"></p></main>
+  </html>
+  <css>
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;padding:22px;background:#101b2a;color:#f4f7fb;font:16px system-ui,sans-serif;display:grid;place-items:center}.app{width:min(100%,680px);padding:26px;border:1px solid #30465e;border-radius:20px;background:#192a3e}.eyebrow{color:#74d7c3;font-size:11px;font-weight:800;letter-spacing:.15em}h1{margin-top:8px}input,textarea,select,button{font:inherit;padding:10px;border-radius:9px;border:1px solid #52677d;margin:5px 0;max-width:100%}input,textarea,select{background:#0e1a29;color:#fff}button{background:#74d7c3;color:#102b2b;border:0;font-weight:700;cursor:pointer}textarea{width:100%;min-height:160px}pre,iframe{max-width:100%;width:100%;overflow:auto;background:#0d1724;color:#d9e8f4;border-radius:10px;padding:12px}#status{color:#9fe6d9;min-height:1.3em}label{display:inline-block;margin:5px}li{padding:5px} 
+  </css>
+  <javascript>
+const map={"صفر":0,"یک":1,"دو":2,"سه":3,"چهار":4,"پنج":5,"شش":6,"شیش":6,"هفت":7,"هشت":8,"نه":9,"ده":10,"یازده":11,"دوازده":12,"سیزده":13,"چهارده":14,"پانزده":15,"شانزده":16,"هفده":17,"هجده":18,"نوزده":19,"بیست":20,"سی":30,"چهل":40,"پنجاه":50,"شصت":60,"هفتاد":70,"هشتاد":80,"نود":90,"یکصد":100,"دویست":200,"سیصد":300,"چهارصد":400,"پانصد":500,"ششصد":600,"هفتصد":700,"هشتصد":800,"نهصد":900};document.getElementById("go").onclick=()=>{let s=words.value.replace(/ي/g,"ی").replace(/ك/g,"ک").split(/\s+و\s+|\s+/).filter(Boolean),total=0,group=0,ok=true;for(const w of s){if(w==="هزار"||w==="میلیون"||w==="میلیارد"){group=group||1;total+=group*(w==="هزار"?1e3:w==="میلیون"?1e6:1e9);group=0}else if(map[w]!==undefined)group+=map[w];else ok=false}out.textContent=ok?String(total+group):"عبارت پشتیبانی‌نشده است."}
+  </javascript>
+</core>
