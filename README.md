@@ -69,6 +69,10 @@ The official public showcase for **AXT CORE**, a tag-based language for web docu
 | CSS Gradient Maker | Builds and copies CSS linear gradients | [gradient-maker.xtcr](image-tools/gradient-maker.xtcr) |
 | Typing Speed Test | Estimates typing speed and accuracy | [typing-speed-test.xtcr](text-tools/typing-speed-test.xtcr) |
 
+## Text Studio
+
+The [text-tools/](text-tools/) folder now contains **56 standalone text programs**. Browse the [complete text-tool catalogue](text-tools/README.md) for writing cleanup, Persian text normalization, formatting, extraction, analysis, and conversion utilities.
+
 ## Games Arcade
 
 The showcase keeps its game projects together in a dedicated [games/](games/) directory instead of mixing them into the everyday application examples. It contains **20 standalone AXT CORE game files**, with a human-readable [game index](games/README.md) and a dedicated automated compile test (`test/games.test.js`). This makes the arcade easy to browse and review as one collection.
