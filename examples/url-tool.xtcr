@@ -1,0 +1,7 @@
+<core>
+  <html><main class="app"><p class="eyebrow">AXT CORE · SHOWCASE</p><h1>URL Encoder Decoder</h1><textarea id="input" placeholder="Enter text or URL component"></textarea><button id="encode">Encode</button><button id="decode">Decode</button><textarea id="output" readonly></textarea><p id="status" role="status" aria-live="polite"></p></main></html>
+  <css>*{box-sizing:border-box}body{margin:0;padding:22px;background:#101b2a;color:#f4f7fb;font:16px system-ui,sans-serif}.app{max-width:760px;margin:auto;padding:24px;background:#192a3e;border:1px solid #30465e;border-radius:20px}.eyebrow{color:#74d7c3;font-size:11px;letter-spacing:.15em;font-weight:800}h1{margin-top:8px}input,textarea,select,button{font:inherit;padding:10px;margin:5px;border:1px solid #52677d;border-radius:9px;max-width:100%}input,textarea,select{background:#0e1a29;color:white}textarea{width:100%;min-height:130px}button{background:#74d7c3;color:#102b2b;border:0;font-weight:700;cursor:pointer}canvas,img,video,audio,iframe{max-width:100%;width:100%;border-radius:10px}canvas{background:#fff}#status{color:#9fe6d9;min-height:1.3em} </css>
+  <javascript>
+encode.onclick=()=>output.value=encodeURIComponent(input.value);decode.onclick=()=>{try{output.value=decodeURIComponent(input.value)}catch{status.textContent="Invalid encoded input."}}
+  </javascript>
+</core>
