@@ -1,0 +1,16 @@
+{
+  "name": "axt-core-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Original real-world projects demonstrating AXT CORE.",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "@axt/core": "0.21.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
