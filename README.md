@@ -69,6 +69,10 @@ The official public showcase for **AXT CORE**, a tag-based language for web docu
 | CSS Gradient Maker | Builds and copies CSS linear gradients | [gradient-maker.xtcr](image-tools/gradient-maker.xtcr) |
 | Typing Speed Test | Estimates typing speed and accuracy | [typing-speed-test.xtcr](text-tools/typing-speed-test.xtcr) |
 
+## AXT CORE Language Studio
+
+The [core-language-tools/](core-language-tools/) directory contains **200 standalone tools** for CORE syntax inspection, formatting, embedded-language analysis, diagnostics, project scaffolding, documentation, testing, conversion, runtime inspection, and reference playgrounds. Browse the [complete 200-tool catalogue](core-language-tools/README.md).
+
 ## Developer Studio
 
 The [developer-tools/](developer-tools/) directory contains **56 standalone developer utilities**, including code formatters, JSON tools, HTML/CSS inspectors, API helpers, and project configuration generators. Browse the [complete developer-tool catalogue](developer-tools/README.md).
@@ -101,6 +105,7 @@ Every project is stored in a topic-specific folder. New additions must be placed
 | [image-tools/](image-tools/) | Image editing, color tools, and image format conversion |
 | [media-tools/](media-tools/) | Audio, video, GIF, and playback tools |
 | [developer-tools/](developer-tools/) | Code, JSON, CSV, URL, and regex utilities |
+| [core-language-tools/](core-language-tools/) | 200 AXT CORE language development tools |
 | [file-tools/](file-tools/) | Local file inspection, conversion, organization, and processing |
 | [games/](games/) | 20 standalone mini-games |
 | [accessibility-tools/](accessibility-tools/) | Accessibility checks |
