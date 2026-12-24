@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFile, readdir } from "node:fs/promises";
 import { analyze, compileWeb } from "@axt/core";
 
-const categories = ["calculators","productivity","text-tools","image-tools","media-tools","developer-tools","file-tools","accessibility-tools","browser-tools","security-tools","puzzles","entertainment"];
+const categories = ["calculators","productivity","text-tools","image-tools","media-tools","developer-tools","file-tools","accessibility-tools","browser-tools","security-tools","puzzles","entertainment","time-tools"];
 const examples = (await Promise.all(categories.map(async (category) =>
   (await readdir(new URL("../" + category + "/", import.meta.url)))
     .filter((name) => name.endsWith(".xtcr"))
@@ -11,7 +11,7 @@ const examples = (await Promise.all(categories.map(async (category) =>
 ))).flat();
 
 test("all categorized showcase apps are discovered", () => {
-  assert.ok(examples.length >= 70, "Expected the existing apps plus the new file and image tools");
+  assert.ok(examples.length >= 120, "Expected the existing apps plus the new file and image tools");
 });
 
 for (const { category, name } of examples) {

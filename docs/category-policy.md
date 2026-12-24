@@ -6,9 +6,11 @@ Every new .xtcr program must live in exactly one topic folder. Do not add applic
 
 | Topic | Directory | Primary purpose |
 | --- | --- | --- |
-| Games | games/ | Interactive arcade games |\n| Entertainment | entertainment/ | Vocabulary, wordplay, proverbs, memory, and reasoning games |
+| Games | games/ | Interactive arcade games |
+| Entertainment | entertainment/ | Vocabulary, wordplay, proverbs, memory, and reasoning games |
 | Calculators | calculators/ | Arithmetic, finance, dates, and unit conversion |
 | Productivity | productivity/ | Notes, tasks, habits, planning, and time management |
+| Time | time-tools/ | Clocks, dates, durations, calendars, time zones, and scheduling |
 | Text | text-tools/ | Text editing, cleanup, comparison, and transformation |
 | Images | image-tools/ | Image editing, image conversion, and color workflows |
 | Media | media-tools/ | Audio, video, GIF, and playback |
@@ -32,6 +34,7 @@ Every new .xtcr program must live in exactly one topic folder. Do not add applic
 ## Current collections
 
 - games/ contains 20 standalone games.
+- time-tools/ contains 50 standalone time and date utilities.
 - file-tools/ contains 20 new file utilities plus two earlier local file applications.
 - image-tools/ contains JPG-to-PNG and PNG-to-JPG converters.
 

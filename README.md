@@ -73,6 +73,10 @@ The official public showcase for **AXT CORE**, a tag-based language for web docu
 
 The [text-tools/](text-tools/) folder now contains **56 standalone text programs**. Browse the [complete text-tool catalogue](text-tools/README.md) for writing cleanup, Persian text normalization, formatting, extraction, analysis, and conversion utilities.
 
+## Time Studio
+
+The [time-tools/](time-tools/) directory contains 50 standalone tools for clocks, dates, durations, calendars, time zones, countdowns, and scheduling. See its [complete catalogue](time-tools/README.md).
+
 ## Games Arcade
 
 The showcase keeps its game projects together in a dedicated [games/](games/) directory instead of mixing them into the everyday application examples. It contains **20 standalone AXT CORE game files**, with a human-readable [game index](games/README.md) and a dedicated automated compile test (`test/games.test.js`). This makes the arcade easy to browse and review as one collection.
@@ -85,8 +89,10 @@ Every project is stored in a topic-specific folder. New additions must be placed
 
 | Directory | Contents |
 | --- | --- |
-| [calculators/](calculators/) | Calculators, converters, and date tools |\n| [entertainment/](entertainment/) | 20 Persian word and brain games |
+| [calculators/](calculators/) | Calculators, converters, and date tools |
+| [entertainment/](entertainment/) | 20 Persian word and brain games |
 | [productivity/](productivity/) | Notes, planning, trackers, and clocks |
+| [time-tools/](time-tools/) | 50 date, clock, duration, calendar, and scheduling tools |
 | [text-tools/](text-tools/) | Text processing and writing utilities |
 | [image-tools/](image-tools/) | Image editing, color tools, and image format conversion |
 | [media-tools/](media-tools/) | Audio, video, GIF, and playback tools |
@@ -98,7 +104,11 @@ Every project is stored in a topic-specific folder. New additions must be placed
 | [security-tools/](security-tools/) | Password utilities |
 | [puzzles/](puzzles/) | Emoji word puzzle |
 
-## Entertainment collection\n\nTwenty Persian-language word, vocabulary, proverb, memory, and reasoning games are available in [entertainment/](entertainment/README.md).\n\n## Run an example
+## Entertainment collection
+
+Twenty Persian-language word, vocabulary, proverb, memory, and reasoning games are available in [entertainment/](entertainment/README.md).
+
+## Run an example
 
 Install the CORE package in your JavaScript application:
 
