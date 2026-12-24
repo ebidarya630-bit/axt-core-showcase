@@ -1,0 +1,11 @@
+<core>
+  <html>
+    <main class="app"><p class="eyebrow">AXT CORE · SHOWCASE</p><h1>Blog Notebook</h1><input id="title" placeholder="Post title"><textarea id="body" placeholder="Write your post..."></textarea><button id="save">Publish post</button><section id="posts"></section><p id="status" role="status" aria-live="polite"></p></main>
+  </html>
+  <css>
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;padding:22px;background:#101b2a;color:#f4f7fb;font:16px system-ui,sans-serif;display:grid;place-items:center}.app{width:min(100%,680px);padding:26px;border:1px solid #30465e;border-radius:20px;background:#192a3e}.eyebrow{color:#74d7c3;font-size:11px;font-weight:800;letter-spacing:.15em}h1{margin-top:8px}input,textarea,select,button{font:inherit;padding:10px;border-radius:9px;border:1px solid #52677d;margin:5px 0;max-width:100%}input,textarea,select{background:#0e1a29;color:#fff}button{background:#74d7c3;color:#102b2b;border:0;font-weight:700;cursor:pointer}textarea{width:100%;min-height:160px}pre,iframe{max-width:100%;width:100%;overflow:auto;background:#0d1724;color:#d9e8f4;border-radius:10px;padding:12px}#status{color:#9fe6d9;min-height:1.3em}label{display:inline-block;margin:5px}li{padding:5px} 
+  </css>
+  <javascript>
+const posts=[];const render=()=>{document.getElementById("posts").innerHTML=posts.map((p,i)=>"<article><h2>"+p.t+"</h2><p>"+p.b.replace(/</g,"&lt;")+"</p><button data-i='"+i+"'>Delete</button></article>").join("")};document.getElementById("save").onclick=()=>{const t=document.getElementById("title").value.trim(),b=document.getElementById("body").value.trim();if(!t||!b)return;posts.unshift({t,b});document.getElementById("title").value="";document.getElementById("body").value="";render();document.getElementById("status").textContent="Post published in this session."};document.getElementById("posts").onclick=e=>{if(e.target.dataset.i!==undefined){posts.splice(+e.target.dataset.i,1);render()}};
+  </javascript>
+</core>
