@@ -28,6 +28,14 @@ The official public showcase for **AXT CORE**, a tag-based language for web docu
 | Stopwatch | Start, pause, resume, lap, and reset timing | [stopwatch.xtcr](examples/stopwatch.xtcr) |
 | Pomodoro Focus | Configurable focus and break countdown sessions | [pomodoro-focus.xtcr](examples/pomodoro-focus.xtcr) |
 | Shopping List | Adds items, checks purchases, and clears completed items | [shopping-list.xtcr](examples/shopping-list.xtcr) |
+| Web Launcher | Opens validated HTTP(S) addresses in a new browser tab; not a full browser | [browser-startpage.xtcr](examples/browser-startpage.xtcr) |
+| Number to Words (Persian) | Converts integers to Persian words | [number-to-words-fa.xtcr](examples/number-to-words-fa.xtcr) |
+| Words to Number (Persian) | Parses common Persian number words into integers | [words-to-number-fa.xtcr](examples/words-to-number-fa.xtcr) |
+| Blog Notebook | Writes, publishes, and deletes local blog drafts | [blog-notebook.xtcr](examples/blog-notebook.xtcr) |
+| Music Player | Plays audio files selected locally on the device | [music-player.xtcr](examples/music-player.xtcr) |
+| Hijri ⇄ Gregorian Converter | Converts dates using browser Islamic calendar support; results may vary by locale | [hijri-gregorian-converter.xtcr](examples/hijri-gregorian-converter.xtcr) |
+| Discount Calculator | Calculates discount amount and final price | [discount-calculator.xtcr](examples/discount-calculator.xtcr) |
+| Profit Calculator | Calculates profit/loss, margin, and markup | [profit-calculator.xtcr](examples/profit-calculator.xtcr) |
 
 ## Run an example
 
