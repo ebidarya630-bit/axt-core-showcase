@@ -1,2 +1,55 @@
-# axt-core-showcase
-Official AXT CORE showcase featuring real-world projects, examples, and demonstrations.
+<div align="center">
+
+# AXT CORE Showcase
+
+**Real applications and practical demonstrations built with AXT CORE (.xtcr).**
+
+[Language repository](https://github.com/ebidarya630-bit/core) · [TextMate grammar](https://github.com/ebidarya630-bit/axt-core-grammar)
+
+</div>
+
+The official public showcase for **AXT CORE**, a tag-based language for web documents, interfaces, interactive experiences, and mixed-language projects.
+
+## Projects
+
+| Project | Demonstrates | Source |
+| --- | --- | --- |
+| Everyday Calculator | DOM interaction, validation, keyboard support | [calculator.xtcr](examples/calculator.xtcr) |
+| Expense Tracker | Forms, records, totals, local storage | [expense-tracker.xtcr](examples/expense-tracker.xtcr) |
+| Knowledge Quiz | Question flow, scoring, feedback | [knowledge-quiz.xtcr](examples/knowledge-quiz.xtcr) |
+| Personal Task Board | Task creation, completion, filters, persistence | [task-board.xtcr](examples/task-board.xtcr) |
+
+## Run an example
+
+Install the CORE package in your JavaScript application:
+
+```sh
+npm install @axt/core
+```
+
+Fetch a source file and render it in the browser:
+
+```js
+import { renderWeb } from "@axt/core";
+
+const response = await fetch("/examples/calculator.xtcr");
+const source = await response.text();
+
+renderWeb(source, { target: document.querySelector("#app") });
+```
+
+The current browser bridge executes embedded HTML, CSS, and JavaScript blocks in a sandboxed iframe. Other embedded languages may be preserved as source but are not automatically executed by this web bridge. See the [runtime documentation](https://github.com/ebidarya630-bit/core#browser-web-runtime-0210).
+
+## Contributing
+
+Original, useful projects are welcome. Read [Contributing Examples](docs/contributing-examples.md) before submitting. Contributions should identify their author and license, explain what they demonstrate, and include meaningful source rather than duplicated or mechanically generated files.
+
+## GitHub Linguist status
+
+This showcase demonstrates CORE syntax and gives developers projects to try. **It does not, by itself, satisfy GitHub Linguist's independent-usage threshold.** Linguist evaluates indexed public usage across independent repositories and users. We will not manufacture counts.
+
+See the official [Linguist contribution requirements](https://github.com/github-linguist/linguist/blob/main/AGENTS.md) and the [CORE readiness notes](https://github.com/ebidarya630-bit/core/blob/main/docs/github-linguist-readiness.md).
+
+## License
+
+Unless a file says otherwise, examples and documentation are provided under the MIT License. See [LICENSE](LICENSE).
