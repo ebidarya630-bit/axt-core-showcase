@@ -14,66 +14,85 @@ The official public showcase for **AXT CORE**, a tag-based language for web docu
 
 | Project | Demonstrates | Source |
 | --- | --- | --- |
-| Everyday Calculator | DOM interaction, validation, keyboard support | [calculator.xtcr](examples/calculator.xtcr) |
-| Expense Tracker | Forms, records, totals, local storage | [expense-tracker.xtcr](examples/expense-tracker.xtcr) |
+| Everyday Calculator | DOM interaction, validation, keyboard support | [calculator.xtcr](calculators/calculator.xtcr) |
+| Expense Tracker | Forms, records, totals, local storage | [expense-tracker.xtcr](productivity/expense-tracker.xtcr) |
 | Knowledge Quiz | Question flow, scoring, feedback | [knowledge-quiz.xtcr](examples/knowledge-quiz.xtcr) |
-| Personal Task Board | Task creation, completion, filters, persistence | [task-board.xtcr](examples/task-board.xtcr) |
-| Accessibility Quick Audit | Local HTML checks for common accessibility issues | [accessibility-auditor.xtcr](examples/accessibility-auditor.xtcr) |
-| WCAG Contrast Checker | Calculates text/background contrast and WCAG thresholds | [contrast-checker.xtcr](examples/contrast-checker.xtcr) |
-| JSON Workbench | Validates, formats, minifies, and copies JSON locally | [json-workbench.xtcr](examples/json-workbench.xtcr) |
-| Password Strength Checker | Local password-strength heuristics with privacy warnings | [password-strength-checker.xtcr](examples/password-strength-checker.xtcr) |
-| Image Compressor | Converts and compresses images locally to WebP or JPEG | [image-compressor.xtcr](examples/image-compressor.xtcr) |
-| Invoice Builder | Creates printable itemized invoices with tax totals | [invoice-builder.xtcr](examples/invoice-builder.xtcr) |
-| Quick Notes | Creates, saves, lists, and deletes private local notes | [quick-notes.xtcr](examples/quick-notes.xtcr) |
-| Stopwatch | Start, pause, resume, lap, and reset timing | [stopwatch.xtcr](examples/stopwatch.xtcr) |
-| Pomodoro Focus | Configurable focus and break countdown sessions | [pomodoro-focus.xtcr](examples/pomodoro-focus.xtcr) |
-| Shopping List | Adds items, checks purchases, and clears completed items | [shopping-list.xtcr](examples/shopping-list.xtcr) |
-| Web Launcher | Opens validated HTTP(S) addresses in a new browser tab; not a full browser | [browser-startpage.xtcr](examples/browser-startpage.xtcr) |
-| Number to Words (Persian) | Converts integers to Persian words | [number-to-words-fa.xtcr](examples/number-to-words-fa.xtcr) |
-| Words to Number (Persian) | Parses common Persian number words into integers | [words-to-number-fa.xtcr](examples/words-to-number-fa.xtcr) |
-| Blog Notebook | Writes, publishes, and deletes local blog drafts | [blog-notebook.xtcr](examples/blog-notebook.xtcr) |
-| Music Player | Plays audio files selected locally on the device | [music-player.xtcr](examples/music-player.xtcr) |
-| Hijri ⇄ Gregorian Converter | Converts dates using browser Islamic calendar support; results may vary by locale | [hijri-gregorian-converter.xtcr](examples/hijri-gregorian-converter.xtcr) |
-| Discount Calculator | Calculates discount amount and final price | [discount-calculator.xtcr](examples/discount-calculator.xtcr) |
-| Profit Calculator | Calculates profit/loss, margin, and markup | [profit-calculator.xtcr](examples/profit-calculator.xtcr) |
-| Local File Opener | Previews local text, image, and PDF files without uploading | [file-opener.xtcr](examples/file-opener.xtcr) |
-| Local File Editor | Opens and edits text files locally, then downloads the result | [file-editor.xtcr](examples/file-editor.xtcr) |
-| HTML Code Editor | Edits HTML/CSS/JS with a sandboxed live preview | [code-editor.xtcr](examples/code-editor.xtcr) |
-| Voice Recorder | Records microphone audio after permission and downloads the recording | [voice-recorder.xtcr](examples/voice-recorder.xtcr) |
-| Digital Clock | Live local time and date with 12/24-hour display | [digital-clock.xtcr](examples/digital-clock.xtcr) |
-| Countdown Timer | Start, pause, resume, and reset a custom countdown | [countdown-timer.xtcr](examples/countdown-timer.xtcr) |
-| Length Converter | Converts meters, kilometers, centimeters, miles, and feet | [unit-converter.xtcr](examples/unit-converter.xtcr) |
-| Text Case Converter | Converts text to upper, lower, title, and sentence case | [text-case-converter.xtcr](examples/text-case-converter.xtcr) |
-| Word Counter | Counts words, characters, and sentences | [word-counter.xtcr](examples/word-counter.xtcr) |
-| Daily Habit Tracker | Tracks daily habits; browser storage is optional | [habit-tracker.xtcr](examples/habit-tracker.xtcr) |
-| Password Generator | Generates random passwords locally | [password-generator.xtcr](examples/password-generator.xtcr) |
-| HEX ⇄ RGB Color Tool | Converts HEX colors to RGB and previews the color | [color-converter.xtcr](examples/color-converter.xtcr) |
-| Age Calculator | Calculates age in years, months, and days | [age-calculator.xtcr](examples/age-calculator.xtcr) |
-| Random Picker | Selects one item from a user-provided list | [random-picker.xtcr](examples/random-picker.xtcr) |
-| Monthly Calendar | Displays a selectable month in a calendar grid | [monthly-calendar.xtcr](examples/monthly-calendar.xtcr) |
-| Alarm Clock | Sets a local browser alarm for a chosen time | [alarm-clock.xtcr](examples/alarm-clock.xtcr) |
-| Emoji Combiner | Builds copyable emoji sequences from selected symbols | [emoji-combiner.xtcr](examples/emoji-combiner.xtcr) |
-| GIF Maker | Creates animated GIFs from selected image frames using a CDN encoder | [gif-maker.xtcr](examples/gif-maker.xtcr) |
-| Image Theme Changer | Applies visual filters and exports themed images | [image-theme-changer.xtcr](examples/image-theme-changer.xtcr) |
-| Emoji Word Quiz | Guesses words from emoji clues and tracks score | [emoji-guess.xtcr](examples/emoji-guess.xtcr) |
-| Color Picker | Picks colors and displays HEX, RGB, and HSL values | [color-picker.xtcr](examples/color-picker.xtcr) |
-| Simple Photo Editor | Adjusts brightness, contrast, saturation, and grayscale locally | [photo-editor.xtcr](examples/photo-editor.xtcr) |
-| Simple Audio Editor | Previews a selected range and exports trimmed WAV audio locally | [audio-editor.xtcr](examples/audio-editor.xtcr) |
-| Simple Video Trimmer | Exports a selected video segment as WebM where MediaRecorder is supported | [video-editor.xtcr](examples/video-editor.xtcr) |
-| Markdown Previewer | Renders a safe basic Markdown subset locally | [markdown-preview.xtcr](examples/markdown-preview.xtcr) |
-| CSV Viewer | Opens local CSV files in a table (simple comma-separated parser) | [csv-viewer.xtcr](examples/csv-viewer.xtcr) |
-| Base64 Tool | Encodes and decodes UTF-8 text locally | [base64-tool.xtcr](examples/base64-tool.xtcr) |
-| URL Encoder / Decoder | Encodes and decodes URL components | [url-tool.xtcr](examples/url-tool.xtcr) |
-| Regex Tester | Tests regular expressions against sample text | [regex-tester.xtcr](examples/regex-tester.xtcr) |
-| Text Difference Checker | Compares two texts line by line | [text-diff.xtcr](examples/text-diff.xtcr) |
-| CSS Gradient Maker | Builds and copies CSS linear gradients | [gradient-maker.xtcr](examples/gradient-maker.xtcr) |
-| Typing Speed Test | Estimates typing speed and accuracy | [typing-speed-test.xtcr](examples/typing-speed-test.xtcr) |
+| Personal Task Board | Task creation, completion, filters, persistence | [task-board.xtcr](productivity/task-board.xtcr) |
+| Accessibility Quick Audit | Local HTML checks for common accessibility issues | [accessibility-auditor.xtcr](accessibility-tools/accessibility-auditor.xtcr) |
+| WCAG Contrast Checker | Calculates text/background contrast and WCAG thresholds | [contrast-checker.xtcr](image-tools/contrast-checker.xtcr) |
+| JSON Workbench | Validates, formats, minifies, and copies JSON locally | [json-workbench.xtcr](developer-tools/json-workbench.xtcr) |
+| Password Strength Checker | Local password-strength heuristics with privacy warnings | [password-strength-checker.xtcr](security-tools/password-strength-checker.xtcr) |
+| Image Compressor | Converts and compresses images locally to WebP or JPEG | [image-compressor.xtcr](image-tools/image-compressor.xtcr) |
+| Invoice Builder | Creates printable itemized invoices with tax totals | [invoice-builder.xtcr](calculators/invoice-builder.xtcr) |
+| Quick Notes | Creates, saves, lists, and deletes private local notes | [quick-notes.xtcr](productivity/quick-notes.xtcr) |
+| Stopwatch | Start, pause, resume, lap, and reset timing | [stopwatch.xtcr](productivity/stopwatch.xtcr) |
+| Pomodoro Focus | Configurable focus and break countdown sessions | [pomodoro-focus.xtcr](productivity/pomodoro-focus.xtcr) |
+| Shopping List | Adds items, checks purchases, and clears completed items | [shopping-list.xtcr](productivity/shopping-list.xtcr) |
+| Web Launcher | Opens validated HTTP(S) addresses in a new browser tab; not a full browser | [browser-startpage.xtcr](browser-tools/browser-startpage.xtcr) |
+| Number to Words (Persian) | Converts integers to Persian words | [number-to-words-fa.xtcr](calculators/number-to-words-fa.xtcr) |
+| Words to Number (Persian) | Parses common Persian number words into integers | [words-to-number-fa.xtcr](calculators/words-to-number-fa.xtcr) |
+| Blog Notebook | Writes, publishes, and deletes local blog drafts | [blog-notebook.xtcr](productivity/blog-notebook.xtcr) |
+| Music Player | Plays audio files selected locally on the device | [music-player.xtcr](media-tools/music-player.xtcr) |
+| Hijri ⇄ Gregorian Converter | Converts dates using browser Islamic calendar support; results may vary by locale | [hijri-gregorian-converter.xtcr](calculators/hijri-gregorian-converter.xtcr) |
+| Discount Calculator | Calculates discount amount and final price | [discount-calculator.xtcr](calculators/discount-calculator.xtcr) |
+| Profit Calculator | Calculates profit/loss, margin, and markup | [profit-calculator.xtcr](calculators/profit-calculator.xtcr) |
+| Local File Opener | Previews local text, image, and PDF files without uploading | [file-opener.xtcr](file-tools/file-opener.xtcr) |
+| Local File Editor | Opens and edits text files locally, then downloads the result | [file-editor.xtcr](file-tools/file-editor.xtcr) |
+| HTML Code Editor | Edits HTML/CSS/JS with a sandboxed live preview | [code-editor.xtcr](developer-tools/code-editor.xtcr) |
+| Voice Recorder | Records microphone audio after permission and downloads the recording | [voice-recorder.xtcr](media-tools/voice-recorder.xtcr) |
+| Digital Clock | Live local time and date with 12/24-hour display | [digital-clock.xtcr](productivity/digital-clock.xtcr) |
+| Countdown Timer | Start, pause, resume, and reset a custom countdown | [countdown-timer.xtcr](productivity/countdown-timer.xtcr) |
+| Length Converter | Converts meters, kilometers, centimeters, miles, and feet | [unit-converter.xtcr](calculators/unit-converter.xtcr) |
+| Text Case Converter | Converts text to upper, lower, title, and sentence case | [text-case-converter.xtcr](text-tools/text-case-converter.xtcr) |
+| Word Counter | Counts words, characters, and sentences | [word-counter.xtcr](text-tools/word-counter.xtcr) |
+| Daily Habit Tracker | Tracks daily habits; browser storage is optional | [habit-tracker.xtcr](productivity/habit-tracker.xtcr) |
+| Password Generator | Generates random passwords locally | [password-generator.xtcr](security-tools/password-generator.xtcr) |
+| HEX ⇄ RGB Color Tool | Converts HEX colors to RGB and previews the color | [color-converter.xtcr](image-tools/color-converter.xtcr) |
+| Age Calculator | Calculates age in years, months, and days | [age-calculator.xtcr](calculators/age-calculator.xtcr) |
+| Random Picker | Selects one item from a user-provided list | [random-picker.xtcr](productivity/random-picker.xtcr) |
+| Monthly Calendar | Displays a selectable month in a calendar grid | [monthly-calendar.xtcr](productivity/monthly-calendar.xtcr) |
+| Alarm Clock | Sets a local browser alarm for a chosen time | [alarm-clock.xtcr](productivity/alarm-clock.xtcr) |
+| Emoji Combiner | Builds copyable emoji sequences from selected symbols | [emoji-combiner.xtcr](text-tools/emoji-combiner.xtcr) |
+| GIF Maker | Creates animated GIFs from selected image frames using a CDN encoder | [gif-maker.xtcr](media-tools/gif-maker.xtcr) |
+| Image Theme Changer | Applies visual filters and exports themed images | [image-theme-changer.xtcr](image-tools/image-theme-changer.xtcr) |
+| Emoji Word Quiz | Guesses words from emoji clues and tracks score | [emoji-guess.xtcr](puzzles/emoji-guess.xtcr) |
+| Color Picker | Picks colors and displays HEX, RGB, and HSL values | [color-picker.xtcr](image-tools/color-picker.xtcr) |
+| Simple Photo Editor | Adjusts brightness, contrast, saturation, and grayscale locally | [photo-editor.xtcr](image-tools/photo-editor.xtcr) |
+| Simple Audio Editor | Previews a selected range and exports trimmed WAV audio locally | [audio-editor.xtcr](media-tools/audio-editor.xtcr) |
+| Simple Video Trimmer | Exports a selected video segment as WebM where MediaRecorder is supported | [video-editor.xtcr](media-tools/video-editor.xtcr) |
+| Markdown Previewer | Renders a safe basic Markdown subset locally | [markdown-preview.xtcr](text-tools/markdown-preview.xtcr) |
+| CSV Viewer | Opens local CSV files in a table (simple comma-separated parser) | [csv-viewer.xtcr](developer-tools/csv-viewer.xtcr) |
+| Base64 Tool | Encodes and decodes UTF-8 text locally | [base64-tool.xtcr](developer-tools/base64-tool.xtcr) |
+| URL Encoder / Decoder | Encodes and decodes URL components | [url-tool.xtcr](developer-tools/url-tool.xtcr) |
+| Regex Tester | Tests regular expressions against sample text | [regex-tester.xtcr](developer-tools/regex-tester.xtcr) |
+| Text Difference Checker | Compares two texts line by line | [text-diff.xtcr](text-tools/text-diff.xtcr) |
+| CSS Gradient Maker | Builds and copies CSS linear gradients | [gradient-maker.xtcr](image-tools/gradient-maker.xtcr) |
+| Typing Speed Test | Estimates typing speed and accuracy | [typing-speed-test.xtcr](text-tools/typing-speed-test.xtcr) |
 
 ## Games Arcade
 
 The showcase keeps its game projects together in a dedicated [games/](games/) directory instead of mixing them into the everyday application examples. It contains **20 standalone AXT CORE game files**, with a human-readable [game index](games/README.md) and a dedicated automated compile test (`test/games.test.js`). This makes the arcade easy to browse and review as one collection.
 
 [Browse all 20 CORE games](games/README.md) · [Open the games folder](games/)
+
+## Organized project directories
+
+Every project is stored in a topic-specific folder. New additions must be placed in the matching category and included in that folder's README and automated validation.
+
+| Directory | Contents |
+| --- | --- |
+| [calculators/](calculators/) | Calculators, converters, and date tools |
+| [productivity/](productivity/) | Notes, planning, trackers, and clocks |
+| [text-tools/](text-tools/) | Text processing and writing utilities |
+| [image-tools/](image-tools/) | Image editing, color tools, and image format conversion |
+| [media-tools/](media-tools/) | Audio, video, GIF, and playback tools |
+| [developer-tools/](developer-tools/) | Code, JSON, CSV, URL, and regex utilities |
+| [file-tools/](file-tools/) | Local file inspection, conversion, organization, and processing |
+| [games/](games/) | 20 standalone mini-games |
+| [accessibility-tools/](accessibility-tools/) | Accessibility checks |
+| [browser-tools/](browser-tools/) | Browser start page |
+| [security-tools/](security-tools/) | Password utilities |
+| [puzzles/](puzzles/) | Emoji word puzzle |
 
 ## Run an example
 
@@ -88,7 +107,7 @@ Fetch a source file and render it in the browser:
 ```js
 import { renderWeb } from "@axt/core";
 
-const response = await fetch("/examples/calculator.xtcr");
+const response = await fetch("/calculators/calculator.xtcr");
 const source = await response.text();
 
 renderWeb(source, { target: document.querySelector("#app") });
