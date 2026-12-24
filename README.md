@@ -69,6 +69,12 @@ The official public showcase for **AXT CORE**, a tag-based language for web docu
 | CSS Gradient Maker | Builds and copies CSS linear gradients | [gradient-maker.xtcr](examples/gradient-maker.xtcr) |
 | Typing Speed Test | Estimates typing speed and accuracy | [typing-speed-test.xtcr](examples/typing-speed-test.xtcr) |
 
+## Games Arcade
+
+The showcase keeps its game projects together in a dedicated [games/](games/) directory instead of mixing them into the everyday application examples. It contains **20 standalone AXT CORE game files**, with a human-readable [game index](games/README.md) and a dedicated automated compile test (`test/games.test.js`). This makes the arcade easy to browse and review as one collection.
+
+[Browse all 20 CORE games](games/README.md) · [Open the games folder](games/)
+
 ## Run an example
 
 Install the CORE package in your JavaScript application:
