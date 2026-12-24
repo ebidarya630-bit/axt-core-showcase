@@ -1,0 +1,11 @@
+<core>
+  <html>
+    <main class="app"><p class="eyebrow">AXT CORE · SHOWCASE</p><h1>عدد به حروف فارسی</h1><input id="n" type="number" min="0" max="999999999999" placeholder="مثلاً ۱۲۳۴۵"><button id="go">تبدیل</button><h2 id="out"></h2><p id="status" role="status" aria-live="polite"></p></main>
+  </html>
+  <css>
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;padding:22px;background:#101b2a;color:#f4f7fb;font:16px system-ui,sans-serif;display:grid;place-items:center}.app{width:min(100%,680px);padding:26px;border:1px solid #30465e;border-radius:20px;background:#192a3e}.eyebrow{color:#74d7c3;font-size:11px;font-weight:800;letter-spacing:.15em}h1{margin-top:8px}input,textarea,select,button{font:inherit;padding:10px;border-radius:9px;border:1px solid #52677d;margin:5px 0;max-width:100%}input,textarea,select{background:#0e1a29;color:#fff}button{background:#74d7c3;color:#102b2b;border:0;font-weight:700;cursor:pointer}textarea{width:100%;min-height:160px}pre,iframe{max-width:100%;width:100%;overflow:auto;background:#0d1724;color:#d9e8f4;border-radius:10px;padding:12px}#status{color:#9fe6d9;min-height:1.3em}label{display:inline-block;margin:5px}li{padding:5px} 
+  </css>
+  <javascript>
+const ones=["","یک","دو","سه","چهار","پنج","شش","هفت","هشت","نه"],teens=["ده","یازده","دوازده","سیزده","چهارده","پانزده","شانزده","هفده","هجده","نوزده"],tens=["","","بیست","سی","چهل","پنجاه","شصت","هفتاد","هشتاد","نود"],hund=["","یکصد","دویست","سیصد","چهارصد","پانصد","ششصد","هفتصد","هشتصد","نهصد"];function part(x){let a=[];if(x>=100){a.push(hund[Math.floor(x/100)]);x%=100}if(x>=10&&x<20)a.push(teens[x-10]);else{if(x>=20){a.push(tens[Math.floor(x/10)]);x%=10}if(x)a.push(ones[x])}return a.join(" و ")}document.getElementById("go").onclick=()=>{let x=Number(n.value);if(!Number.isSafeInteger(x)||x<0||x>999999999999){out.textContent="عدد صحیح بین صفر تا ۹۹۹ میلیارد وارد کنید.";return}if(!x){out.textContent="صفر";return}let names=["","هزار","میلیون","میلیارد"],a=[],i=0;while(x){let q=x%1000;if(q)a.unshift(part(q)+(names[i]?" "+names[i]:""));x=Math.floor(x/1000);i++}out.textContent=a.join(" و ")}
+  </javascript>
+</core>
