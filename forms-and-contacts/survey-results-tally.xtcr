@@ -1,0 +1,58 @@
+<core>
+<html>
+<main class="app">
+<p class="eyebrow">AXT CORE · FORMS AND CONTACTS</p>
+<h1>Survey Results Tally</h1>
+<p class="hint">Survey Results Tally: a focused everyday tool for preparing, organizing, calculating or reviewing forms and contacts information.</p>
+<label for="input">Main details / records</label>
+<textarea id="input" rows="7" placeholder="Enter information, one record per line. For tables use name | value | notes."></textarea>
+<label for="extra">Additional details / context</label>
+<input id="extra" placeholder="Optional date, reference, recipient or notes">
+<div class="actions"><button id="run" type="button">Prepare result</button><button id="copy" type="button" class="secondary">Copy</button><button id="download" type="button" class="secondary">Download TXT</button><button id="clear" type="button" class="secondary">Clear</button></div>
+<p id="status" role="status" aria-live="polite">Your information stays in this browser tab unless you copy or download it.</p>
+<label for="output">Prepared result</label><textarea id="output" rows="12" readonly placeholder="Your result will appear here."></textarea>
+<p class="note">Review all generated information before issuing, signing, paying, or sending official documents. This helper is not legal, tax, payroll or accounting advice.</p>
+</main>
+</html>
+<css>
+*{box-sizing:border-box}body{margin:0;padding:22px;background:#eef4f5;color:#203039;font-family:system-ui,sans-serif}.app{max-width:780px;margin:18px auto;padding:28px;background:#fff;border:1px solid #dce8e8;border-radius:18px;box-shadow:0 12px 35px #163b4210}.eyebrow{font-size:11px;font-weight:800;letter-spacing:.13em;color:#078b78}h1{margin:8px 0}.hint,.note,#status{color:#64757b;line-height:1.6}label{display:block;margin:18px 0 7px;font-weight:700;font-size:14px}textarea,input{display:block;width:100%;padding:12px;border:1px solid #cbd9dc;border-radius:10px;font:inherit;resize:vertical}input{margin-bottom:10px}.actions{display:flex;flex-wrap:wrap;gap:9px;margin:16px 0}button{padding:10px 15px;border:0;border-radius:9px;background:#087e70;color:white;font:inherit;font-weight:700;cursor:pointer}.secondary{background:#e8f1f1;color:#24524e}#status{font-size:13px;min-height:22px}.note{font-size:12px;border-top:1px solid #e5eeee;padding-top:12px}@media(max-width:560px){.app{padding:18px}.actions button{flex:1}}
+</css>
+<javascript>
+const cfg={"slug":"survey-results-tally","title":"Survey Results Tally","op":"budget"};
+const cfg=__CONFIG__;
+const input=document.getElementById("input"),extra=document.getElementById("extra"),out=document.getElementById("output"),status=document.getElementById("status");
+const lines=s=>s.split(/\\r?\\n/).map(x=>x.trim()).filter(Boolean);
+const nums=s=>lines(s).map(x=>Number(x.replace(/[^0-9.\\-]/g,""))).filter(Number.isFinite);
+function run(){
+ const raw=input.value.trim(),more=extra.value.trim(),rows=lines(raw);let result="";
+ switch(cfg.op){
+ case "checklist": result=rows.map((x,i)=>(i+1)+". [ ] "+x).join("\\n")||"Add one task per line.";break;
+ case "numbers": {const a=nums(raw),sum=a.reduce((x,y)=>x+y,0);result="Count: "+a.length+"\\nTotal: "+sum.toFixed(2)+"\\nAverage: "+(a.length?(sum/a.length).toFixed(2):"0")+"\\nMinimum: "+(a.length?Math.min(...a):"N/A")+"\\nMaximum: "+(a.length?Math.max(...a):"N/A");break;}
+ case "progress": {const a=nums(raw),done=a[0]||0,total=a[1]||0;result="Completed: "+done+"\\nTotal: "+total+"\\nProgress: "+(total?Math.round(done/total*100):0)+"%\\nRemaining: "+Math.max(0,total-done);break;}
+ case "schedule": result=cfg.title+"\\nDate / period: "+(more||"Not specified")+"\\n\\n"+rows.map((x,i)=>(i+1)+". "+x).join("\\n");break;
+ case "table": {const a=rows.map(x=>x.split(/[|,\\t]/).map(v=>v.trim()));result=a.map(r=>r.join(" | ")).join("\\n");break;}
+ case "contacts": result=rows.map(x=>{const p=x.split(/[|,;]/).map(v=>v.trim());return "BEGIN:VCARD\\nVERSION:3.0\\nFN:"+ (p[0]||"") +"\\nTEL:"+ (p[1]||"") +"\\nEMAIL:"+ (p[2]||"") +"\\nEND:VCARD";}).join("\\n\\n")||"Enter name | phone | email.";break;
+ case "compare": result=rows.map((x,i)=>(i+1)+". "+x).join("\\n")+"\\n\\nCompare options using the same criteria: cost, quality, delivery and support.";break;
+ case "stock": result=rows.map(x=>{const p=x.split(/[|,]/).map(v=>v.trim()),q=Number(p[1]),m=Number(p[2]);return (p[0]||"Item")+": "+(Number.isFinite(q)?q:"?")+" in stock"+(Number.isFinite(m)&&q<=m?"  ** REORDER **":"");}).join("\\n")||"Enter item | quantity | minimum.";break;
+ case "hours": {const a=nums(raw),sum=a.reduce((x,y)=>x+y,0);result="Recorded hours: "+a.length+"\\nTotal hours: "+sum.toFixed(2)+"\\nAverage per entry: "+(a.length?(sum/a.length).toFixed(2):"0");break;}
+ case "survey": {const count={};rows.forEach(x=>count[x]=(count[x]||0)+1);result=Object.entries(count).sort((a,b)=>b[1]-a[1]).map(([k,v])=>k+": "+v+" ("+Math.round(v/Math.max(rows.length,1)*100)+"%)").join("\\n")||"Enter one response per line.";break;}
+ case "dedupe": {const a=[...new Set(rows)];result=a.join("\\n")+"\\n\\nRemoved duplicates: "+(rows.length-a.length);break;}
+ case "sort": result=[...rows].sort((a,b)=>a.localeCompare(b,undefined,{numeric:true,sensitivity:"base"})).join("\\n");break;
+ case "email": result="Subject: "+(more||cfg.title)+"\\n\\nHello,\\n\\n"+(raw||"[Add your message here]")+"\\n\\nThank you,\\n[Your name]";break;
+ case "invoice": {let total=0;const body=rows.map(x=>{const p=x.split(/[|,]/),q=Number(p[1])||0,price=Number(p[2])||0,line=q*price;total+=line;return (p[0]||"Item")+" | "+q+" x "+price.toFixed(2)+" = "+line.toFixed(2);});result=cfg.title+"\\n"+body.join("\\n")+"\\n\\nTOTAL: "+total.toFixed(2);break;}
+ case "budget": {let total=0;const body=rows.map(x=>{const p=x.split(/[|,]/),v=Number((p[1]||"").replace(/[^0-9.\\-]/g,""))||0;total+=v;return (p[0]||"Category")+": "+v.toFixed(2);});result=body.join("\\n")+"\\n\\nTOTAL: "+total.toFixed(2);break;}
+ case "metrics": {const a=nums(raw),done=a[0]||0,total=a[1]||0;result="Target: "+total+"\\nActual: "+done+"\\nAchievement: "+(total?Math.round(done/total*100):0)+"%\\nGap: "+(total-done);break;}
+ case "csv": result=rows.map(x=>x.split(/[|\\t]/).map(v=>'"'+v.replace(/"/g,'""')+'"').join(",")).join("\\n");break;
+ case "report": result=cfg.title+"\\n==============================\\n"+raw+"\\n\\nAdditional notes: "+(more||"None provided")+"\\n\\nPrepared: "+new Date().toLocaleString();break;
+ case "steps": result=rows.map((x,i)=> "Step "+(i+1)+": "+x).join("\\n")||"Add each procedure step on a new line.";break;
+ default: result=cfg.title+"\\n\\n"+raw+"\\n\\n"+(more?"Notes: "+more:"");
+ }
+ out.value=result;status.textContent="Ready. Review the result before using or sending it.";
+}
+document.getElementById("run").addEventListener("click",run);
+document.getElementById("copy").addEventListener("click",async()=>{if(!out.value)run();try{await navigator.clipboard.writeText(out.value);status.textContent="Copied to clipboard."}catch{out.select();status.textContent="Select the result and copy it manually."}});
+document.getElementById("download").addEventListener("click",()=>{if(!out.value)run();const a=document.createElement("a"),u=URL.createObjectURL(new Blob([out.value],{type:"text/plain;charset=utf-8"}));a.href=u;a.download=cfg.slug+".txt";a.click();URL.revokeObjectURL(u);});
+document.getElementById("clear").addEventListener("click",()=>{input.value="";extra.value="";out.value="";status.textContent="Cleared."});
+
+</javascript>
+</core>

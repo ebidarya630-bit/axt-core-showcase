@@ -151,3 +151,21 @@ See the official [Linguist contribution requirements](https://github.com/github-
 ## License
 
 Unless a file says otherwise, examples and documentation are provided under the MIT License. See [LICENSE](LICENSE).
+
+
+## Everyday and Office Applications
+
+The showcase now includes **200 additional standalone applications** for daily life, office administration, finance records, business operations, personal organization, forms and contacts, inventory, HR, education, customer service, and reports. Browse the [200-app collection](office-documents/README.md) and its ten category catalogues:
+
+- [Office Documents](office-documents/README.md)
+- [Business Administration](business-admin/README.md)
+- [Finance and Accounting Records](finance-records/README.md)
+- [Personal Organization](personal-organization/README.md)
+- [Forms and Contacts](forms-and-contacts/README.md)
+- [Inventory and Operations](inventory-and-operations/README.md)
+- [HR and Workplace](hr-and-workplace/README.md)
+- [Education and Training](education-and-training/README.md)
+- [Customer Service](customer-service/README.md)
+- [Data and Reports](data-and-reports/README.md)
+
+All 200 applications are included in the recursive CORE validation suite. Their tools prepare local text, calculations, checklists, and records in the browser; review generated content before using it as an official, legal, payroll, tax, or accounting document.
