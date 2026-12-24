@@ -16,7 +16,7 @@ The official public showcase for **AXT CORE**, a tag-based language for web docu
 | --- | --- | --- |
 | Everyday Calculator | DOM interaction, validation, keyboard support | [calculator.xtcr](calculators/calculator.xtcr) |
 | Expense Tracker | Forms, records, totals, local storage | [expense-tracker.xtcr](productivity/expense-tracker.xtcr) |
-| Knowledge Quiz | Question flow, scoring, feedback | [knowledge-quiz.xtcr](examples/knowledge-quiz.xtcr) |
+| Knowledge Quiz | Question flow, scoring, feedback | [knowledge-quiz.xtcr](puzzles/knowledge-quiz.xtcr) |
 | Personal Task Board | Task creation, completion, filters, persistence | [task-board.xtcr](productivity/task-board.xtcr) |
 | Accessibility Quick Audit | Local HTML checks for common accessibility issues | [accessibility-auditor.xtcr](accessibility-tools/accessibility-auditor.xtcr) |
 | WCAG Contrast Checker | Calculates text/background contrast and WCAG thresholds | [contrast-checker.xtcr](image-tools/contrast-checker.xtcr) |
