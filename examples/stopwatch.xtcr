@@ -1,0 +1,16 @@
+<core>
+  <html>
+    <main class="watch"><p class="eyebrow">AXT CORE · EVERYDAY 12</p><h1>Stopwatch</h1><output id="time" aria-live="off">00:00.00</output><div class="buttons"><button id="start">Start</button><button id="lap" disabled>Lap</button><button id="reset">Reset</button></div><h2>Laps</h2><ol id="laps"></ol><p id="status" role="status" aria-live="polite">Ready when you are.</p></main>
+  </html>
+  <css>
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px;background:#101b2a;color:#f4f7fb;font-family:system-ui,sans-serif}.watch{width:min(100%,520px);padding:30px;border:1px solid #30465e;border-radius:22px;background:#192a3e;text-align:center}.eyebrow{color:#74d7c3;font-size:11px;font-weight:800;letter-spacing:.15em}output{display:block;margin:32px 0;font-size:clamp(42px,12vw,76px);font-variant-numeric:tabular-nums;letter-spacing:.03em}.buttons{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}button{padding:11px 19px;border:0;border-radius:9px;background:#74d7c3;color:#102b2b;font:inherit;font-weight:700;cursor:pointer}button:disabled{opacity:.4}#reset{background:#344a61;color:white}li{padding:8px;border-bottom:1px solid #30465e;text-align:left;font-variant-numeric:tabular-nums}#status{color:#b6c8d8}
+  </css>
+  <javascript>
+    let elapsed=0,started=0,running=false,handle=null,laps=0;const display=document.getElementById("time"),start=document.getElementById("start"),lap=document.getElementById("lap"),list=document.getElementById("laps");
+    function format(ms){const cent=Math.floor(ms/10)%100,sec=Math.floor(ms/1000)%60,min=Math.floor(ms/60000);return String(min).padStart(2,"0")+":"+String(sec).padStart(2,"0")+"."+String(cent).padStart(2,"0")}
+    function tick(){const now=elapsed+(running?Date.now()-started:0);display.textContent=format(now)}
+    start.addEventListener("click",()=>{if(running){elapsed+=Date.now()-started;running=false;clearInterval(handle);start.textContent="Resume";document.getElementById("status").textContent="Paused."}else{started=Date.now();running=true;handle=setInterval(tick,30);start.textContent="Pause";document.getElementById("status").textContent="Stopwatch running."}lap.disabled=!running;tick()});
+    lap.addEventListener("click",()=>{if(!running)return;laps++;const li=document.createElement("li");li.textContent="Lap "+laps+" · "+format(elapsed+Date.now()-started);list.prepend(li)});
+    document.getElementById("reset").addEventListener("click",()=>{clearInterval(handle);elapsed=0;started=0;running=false;laps=0;start.textContent="Start";lap.disabled=true;list.replaceChildren();tick();document.getElementById("status").textContent="Reset. Ready for a new run."});tick();
+  </javascript>
+</core>
