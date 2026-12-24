@@ -1,0 +1,11 @@
+<core>
+  <html>
+    <main class="app"><p class="eyebrow">AXT CORE · SHOWCASE</p><h1>Daily Habit Tracker</h1><input id="habit" placeholder="New habit"><button id="add">Add habit</button><ul id="list"></ul><p id="status" role="status" aria-live="polite"></p></main>
+  </html>
+  <css>
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;padding:22px;background:#101b2a;color:#f4f7fb;font:16px system-ui,sans-serif;display:grid;place-items:center}.app{width:min(100%,680px);padding:26px;border:1px solid #30465e;border-radius:20px;background:#192a3e}.eyebrow{color:#74d7c3;font-size:11px;font-weight:800;letter-spacing:.15em}h1{margin-top:8px}input,textarea,select,button{font:inherit;padding:10px;border-radius:9px;border:1px solid #52677d;margin:5px 0;max-width:100%}input,textarea,select{background:#0e1a29;color:#fff}button{background:#74d7c3;color:#102b2b;border:0;font-weight:700;cursor:pointer}textarea{width:100%;min-height:160px}pre,iframe{max-width:100%;width:100%;overflow:auto;background:#0d1724;color:#d9e8f4;border-radius:10px;padding:12px}#status{color:#9fe6d9;min-height:1.3em}label{display:inline-block;margin:5px}li{padding:5px} 
+  </css>
+  <javascript>
+let habits=[];try{habits=JSON.parse(localStorage.getItem("axt-habits")||"[]")}catch{}function draw(){list.innerHTML="";habits.forEach((h,i)=>{const li=document.createElement("li"),c=document.createElement("input"),s=document.createElement("span"),b=document.createElement("button");c.type="checkbox";c.checked=h.done;c.onchange=()=>{h.done=c.checked;save()};s.textContent=h.name+" ";b.textContent="Delete";b.onclick=()=>{habits.splice(i,1);save()};li.append(c,s,b);list.append(li)})}function save(){try{localStorage.setItem("axt-habits",JSON.stringify(habits));status.textContent="Saved on this device."}catch{status.textContent="Storage unavailable in this browser context."}draw()}add.onclick=()=>{if(habit.value.trim()){habits.push({name:habit.value.trim(),done:false});habit.value="";save()}};draw();
+  </javascript>
+</core>
