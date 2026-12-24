@@ -19,6 +19,7 @@ The official public showcase for **AXT CORE**, a tag-based language for web docu
 | Knowledge Quiz | Question flow, scoring, feedback | [knowledge-quiz.xtcr](examples/knowledge-quiz.xtcr) |
 | Personal Task Board | Task creation, completion, filters, persistence | [task-board.xtcr](examples/task-board.xtcr) |
 | Accessibility Quick Audit | Local HTML checks for common accessibility issues | [accessibility-auditor.xtcr](examples/accessibility-auditor.xtcr) |
+| WCAG Contrast Checker | Calculates text/background contrast and WCAG thresholds | [contrast-checker.xtcr](examples/contrast-checker.xtcr) |
 
 ## Run an example
 
