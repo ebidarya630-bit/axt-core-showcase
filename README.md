@@ -169,3 +169,21 @@ The showcase now includes **200 additional standalone applications** for daily l
 - [Data and Reports](data-and-reports/README.md)
 
 All 200 applications are included in the recursive CORE validation suite. Their tools prepare local text, calculations, checklists, and records in the browser; review generated content before using it as an official, legal, payroll, tax, or accounting document.
+
+
+## Audio and Sound Applications
+
+Added **200 audio-focused applications** in ten categories: file inspection, recording, editing, conversion, analysis, effects, playlists, transcripts, accessibility and podcast production. Tools are browser-based and process selected files locally. Codec support depends on the browser. See the category catalogues:
+
+- [Audio Library and File Management](audio-library/README.md)
+- [Recording and Microphone Tools](recording-studio/README.md)
+- [Audio Editing and Cutting](audio-editing/README.md)
+- [Audio Conversion and Export](audio-conversion/README.md)
+- [Audio Analysis and Measurement](audio-analysis/README.md)
+- [Audio Effects and Processing](audio-effects/README.md)
+- [Playlists and Track Organization](playlists-and-organization/README.md)
+- [Speech, Voice Notes and Transcripts](speech-and-transcripts/README.md)
+- [Audio Accessibility and Listening](accessibility-audio/README.md)
+- [Podcast and Audio Production](audio-production/README.md)
+
+The test suite recursively validates and compiles all XTCR examples. Audio export is generally uncompressed WAV; recording uses browser-supported MediaRecorder formats. No cloud upload is performed by these examples.
