@@ -13,7 +13,11 @@ const examples = [
   "json-workbench",
   "password-strength-checker",
   "image-compressor",
-  "invoice-builder"
+  "invoice-builder",
+  "quick-notes",
+  "stopwatch",
+  "pomodoro-focus",
+  "shopping-list"
 ];
 
 for (const name of examples) {
