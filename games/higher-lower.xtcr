@@ -1,0 +1,7 @@
+<core>
+<html><main class="game"><small>AXT CORE · GAME ARCADE</small><h1>Higher or Lower</h1><p>Will the next number be higher or lower?</p><h2 id="current" class="big"></h2><button id="higher">Higher</button><button id="lower">Lower</button><h2 id="score">Score: 0</h2><p id="status" role="status" aria-live="polite"></p></main></html>
+<css>body{margin:0;padding:20px;background:#101b2a;color:#f5f7fb;font:16px system-ui}.game{max-width:680px;margin:auto;padding:22px;background:#1a2b40;border-radius:18px;text-align:center}small{color:#74d7c3;letter-spacing:2px}button{padding:10px 15px;margin:5px;border:0;border-radius:9px;background:#74d7c3;color:#102b2b;font-weight:700;cursor:pointer}input{padding:10px;border-radius:8px;max-width:90%;font:inherit}#status{min-height:1.4em;color:#9fe6d9}.grid{display:grid;gap:7px;justify-content:center;margin:15px auto}.cell{width:62px;height:62px;font-size:26px}.big{font-size:38px;font-weight:800}canvas{background:#07111d;border:1px solid #53677d;border-radius:10px;max-width:100%}</css>
+<javascript>
+let n,pts=0;function init(){n=1+Math.floor(Math.random()*13);current.textContent=n}function guess(up){const x=1+Math.floor(Math.random()*13);status.textContent=x===n?"Same number!":(up?x>n:x<n)?"Correct!":"Wrong!";if(x!==n&&(up?x>n:x<n))pts++;else if(x!==n)pts=0;score.textContent="Score: "+pts;n=x;current.textContent=n}higher.onclick=()=>guess(true);lower.onclick=()=>guess(false);init()
+</javascript>
+</core>
