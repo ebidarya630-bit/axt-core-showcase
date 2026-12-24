@@ -81,7 +81,7 @@ Every project is stored in a topic-specific folder. New additions must be placed
 
 | Directory | Contents |
 | --- | --- |
-| [calculators/](calculators/) | Calculators, converters, and date tools |
+| [calculators/](calculators/) | Calculators, converters, and date tools |\n| [entertainment/](entertainment/) | 20 Persian word and brain games |
 | [productivity/](productivity/) | Notes, planning, trackers, and clocks |
 | [text-tools/](text-tools/) | Text processing and writing utilities |
 | [image-tools/](image-tools/) | Image editing, color tools, and image format conversion |
@@ -94,7 +94,7 @@ Every project is stored in a topic-specific folder. New additions must be placed
 | [security-tools/](security-tools/) | Password utilities |
 | [puzzles/](puzzles/) | Emoji word puzzle |
 
-## Run an example
+## Entertainment collection\n\nTwenty Persian-language word, vocabulary, proverb, memory, and reasoning games are available in [entertainment/](entertainment/README.md).\n\n## Run an example
 
 Install the CORE package in your JavaScript application:
 

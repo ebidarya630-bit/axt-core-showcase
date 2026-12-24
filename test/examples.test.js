@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFile, readdir } from "node:fs/promises";
 import { analyze, compileWeb } from "@axt/core";
 
-const categories = ["calculators","productivity","text-tools","image-tools","media-tools","developer-tools","file-tools","accessibility-tools","browser-tools","security-tools","puzzles"];
+const categories = ["calculators","productivity","text-tools","image-tools","media-tools","developer-tools","file-tools","accessibility-tools","browser-tools","security-tools","puzzles","entertainment"];
 const examples = (await Promise.all(categories.map(async (category) =>
   (await readdir(new URL("../" + category + "/", import.meta.url)))
     .filter((name) => name.endsWith(".xtcr"))
