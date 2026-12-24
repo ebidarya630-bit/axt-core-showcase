@@ -1,0 +1,7 @@
+<core>
+<html><main class="app"><p class="eyebrow">AXT CORE · DEVELOPER TOOLS</p><h1>HTML Heading Outline</h1><p>Extract H1-H6 headings to show a document outline.</p><textarea id="v" placeholder="Enter source or data"></textarea><textarea id="other" placeholder="Optional path, key, or mode"></textarea><button id="go">Run tool</button><pre id="out"></pre></main></html>
+<css>*{box-sizing:border-box}body{margin:0;padding:20px;background:#101b2a;color:#f4f7fb;font:15px system-ui;display:grid;place-items:center;min-height:100vh}.app{width:min(100%,760px);padding:24px;border:1px solid #30465e;border-radius:18px;background:#192a3e}.eyebrow{color:#74d7c3;font-size:11px;font-weight:800}textarea,button{display:block;width:100%;padding:11px;margin:8px 0;border-radius:8px;font:inherit}textarea{min-height:110px;background:#0e1a29;color:white;border:1px solid #52677d}button{background:#74d7c3;color:#102b2b;border:0;font-weight:700}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0d1724;padding:14px;border-radius:10px}</css>
+<javascript>
+go.onclick=()=>{let d=new DOMParser().parseFromString(v.value,'text/html');out.textContent=[...d.querySelectorAll('h1,h2,h3,h4,h5,h6')].map(x=>' '.repeat((+x.tagName[1]-1)*2)+x.tagName+' '+x.textContent.trim()).join('\n')||'No headings found'};
+</javascript>
+</core>
