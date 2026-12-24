@@ -1,0 +1,11 @@
+<core>
+  <html>
+    <main class="app"><p class="eyebrow">AXT CORE · SHOWCASE</p><h1>Countdown Timer</h1><input id="mins" type="number" min="0" max="999" value="5" aria-label="Minutes"><input id="secs" type="number" min="0" max="59" value="0" aria-label="Seconds"><h2 id="display">05:00</h2><button id="start">Start</button><button id="reset">Reset</button><p id="status" role="status" aria-live="polite"></p></main>
+  </html>
+  <css>
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;padding:22px;background:#101b2a;color:#f4f7fb;font:16px system-ui,sans-serif;display:grid;place-items:center}.app{width:min(100%,680px);padding:26px;border:1px solid #30465e;border-radius:20px;background:#192a3e}.eyebrow{color:#74d7c3;font-size:11px;font-weight:800;letter-spacing:.15em}h1{margin-top:8px}input,textarea,select,button{font:inherit;padding:10px;border-radius:9px;border:1px solid #52677d;margin:5px 0;max-width:100%}input,textarea,select{background:#0e1a29;color:#fff}button{background:#74d7c3;color:#102b2b;border:0;font-weight:700;cursor:pointer}textarea{width:100%;min-height:160px}pre,iframe{max-width:100%;width:100%;overflow:auto;background:#0d1724;color:#d9e8f4;border-radius:10px;padding:12px}#status{color:#9fe6d9;min-height:1.3em}label{display:inline-block;margin:5px}li{padding:5px} 
+  </css>
+  <javascript>
+let left=300,handle=null;function show(){display.textContent=String(Math.floor(left/60)).padStart(2,"0")+":"+String(left%60).padStart(2,"0")}function stop(){clearInterval(handle);handle=null}start.onclick=()=>{if(handle){stop();start.textContent="Resume";return}if(left<=0)left=Math.max(0,+mins.value*60+(+secs.value));if(left<=0){status.textContent="Set a duration first.";return}start.textContent="Pause";handle=setInterval(()=>{left=Math.max(0,left-1);show();if(!left){stop();start.textContent="Start";status.textContent="Time is up!"}},1000)};reset.onclick=()=>{stop();left=Math.max(0,+mins.value*60+(+secs.value));start.textContent="Start";status.textContent="";show()};show();
+  </javascript>
+</core>
