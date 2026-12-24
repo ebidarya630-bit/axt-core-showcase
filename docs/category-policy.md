@@ -37,5 +37,6 @@ Every new .xtcr program must live in exactly one topic folder. Do not add applic
 - time-tools/ contains 50 standalone time and date utilities.
 - file-tools/ contains 20 new file utilities plus two earlier local file applications.
 - image-tools/ contains JPG-to-PNG and PNG-to-JPG converters.
+- developer-tools/ contains 56 standalone coding and developer utilities.
 
 A folder's README is its local catalogue. The root README is the directory map. Automated tests are the compilation gate.
