@@ -1,0 +1,7 @@
+<core>
+  <html><main class="app"><p class="eyebrow">AXT CORE · SHOWCASE</p><h1>Regex Tester</h1><input id="pattern" placeholder="Regular expression"><input id="flags" value="gi" aria-label="Flags"><textarea id="sample" placeholder="Test text"></textarea><button id="test">Test pattern</button><pre id="result"></pre><p id="status" role="status" aria-live="polite"></p></main></html>
+  <css>*{box-sizing:border-box}body{margin:0;padding:22px;background:#101b2a;color:#f4f7fb;font:16px system-ui,sans-serif}.app{max-width:760px;margin:auto;padding:24px;background:#192a3e;border:1px solid #30465e;border-radius:20px}.eyebrow{color:#74d7c3;font-size:11px;letter-spacing:.15em;font-weight:800}h1{margin-top:8px}input,textarea,select,button{font:inherit;padding:10px;margin:5px;border:1px solid #52677d;border-radius:9px;max-width:100%}input,textarea,select{background:#0e1a29;color:white}textarea{width:100%;min-height:130px}button{background:#74d7c3;color:#102b2b;border:0;font-weight:700;cursor:pointer}canvas,img,video,audio,iframe{max-width:100%;width:100%;border-radius:10px}canvas{background:#fff}#status{color:#9fe6d9;min-height:1.3em} </css>
+  <javascript>
+test.onclick=()=>{try{const re=new RegExp(pattern.value,flags.value),matches=[...sample.value.matchAll(new RegExp(re.source,re.flags.includes("g")?re.flags:re.flags+"g"))];result.textContent=matches.length?matches.map(m=>m[0]+" at index "+m.index).join("\n"): "No matches.";status.textContent=matches.length+" match(es)."}catch(e){status.textContent="Regex error: "+e.message}}
+  </javascript>
+</core>
