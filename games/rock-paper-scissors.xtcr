@@ -1,0 +1,7 @@
+<core>
+<html><main class="game"><small>AXT CORE · GAME ARCADE</small><h1>Rock Paper Scissors</h1><p>Choose your move.</p><button data-m="rock">🪨 Rock</button><button data-m="paper">📄 Paper</button><button data-m="scissors">✂️ Scissors</button><h2 id="result">Ready?</h2><p id="score">You 0 · 0 CPU</p><p id="status" role="status" aria-live="polite"></p></main></html>
+<css>body{margin:0;padding:20px;background:#101b2a;color:#f5f7fb;font:16px system-ui}.game{max-width:680px;margin:auto;padding:22px;background:#1a2b40;border-radius:18px;text-align:center}small{color:#74d7c3;letter-spacing:2px}button{padding:10px 15px;margin:5px;border:0;border-radius:9px;background:#74d7c3;color:#102b2b;font-weight:700;cursor:pointer}input{padding:10px;border-radius:8px;max-width:90%;font:inherit}#status{min-height:1.4em;color:#9fe6d9}.grid{display:grid;gap:7px;justify-content:center;margin:15px auto}.cell{width:62px;height:62px;font-size:26px}.big{font-size:38px;font-weight:800}canvas{background:#07111d;border:1px solid #53677d;border-radius:10px;max-width:100%}</css>
+<javascript>
+let you=0,cpu=0;document.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{const a=b.dataset.m,c=["rock","paper","scissors"][Math.floor(Math.random()*3)];let s=a===c?"Draw":({rock:"scissors",paper:"rock",scissors:"paper"}[a]===c?"You win!":"CPU wins!");if(s==="You win!")you++;if(s==="CPU wins!")cpu++;result.textContent="You: "+a+" · CPU: "+c+" · "+s;score.textContent="You "+you+" · "+cpu+" CPU"})
+</javascript>
+</core>
