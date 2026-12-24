@@ -9,7 +9,11 @@ const examples = [
   "knowledge-quiz",
   "task-board",
   "accessibility-auditor",
-  "contrast-checker"
+  "contrast-checker",
+  "json-workbench",
+  "password-strength-checker",
+  "image-compressor",
+  "invoice-builder"
 ];
 
 for (const name of examples) {
