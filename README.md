@@ -4,7 +4,7 @@
 
 **Real applications and practical demonstrations built with AXT CORE (.xtcr).**
 
-[Language repository](https://github.com/ebidarya630-bit/core) · [TextMate grammar](https://github.com/ebidarya630-bit/axt-core-grammar)
+[Language repository](https://github.com/ebidarya630-bit/core) · [TextMate grammar](https://github.com/ebidarya630-bit/axt-core-grammar) · [Repository family map](https://github.com/ebidarya630-bit/core/blob/main/docs/repositories.md)
 
 </div>
 
