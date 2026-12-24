@@ -18,6 +18,7 @@ The official public showcase for **AXT CORE**, a tag-based language for web docu
 | Expense Tracker | Forms, records, totals, local storage | [expense-tracker.xtcr](examples/expense-tracker.xtcr) |
 | Knowledge Quiz | Question flow, scoring, feedback | [knowledge-quiz.xtcr](examples/knowledge-quiz.xtcr) |
 | Personal Task Board | Task creation, completion, filters, persistence | [task-board.xtcr](examples/task-board.xtcr) |
+| Accessibility Quick Audit | Local HTML checks for common accessibility issues | [accessibility-auditor.xtcr](examples/accessibility-auditor.xtcr) |
 
 ## Run an example
 
